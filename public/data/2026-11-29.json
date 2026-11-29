@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-29",
+  "currentAffairs": [
+    {
+      "point": "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
+      "whyInNews": "Delimitation is a politically sensitive issue involving redrawing electoral boundaries and potentially altering representation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece"
+    },
+    {
+      "point": "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks.",
+      "whyInNews": "This action unlocks approximately ₹40,000 crore in liquidity and is intended to stimulate credit deployment within the Indian economy.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-cuts-daily-crr-maintenance-to-90-to-unlock-over-40000-crore/article71751043.ece"
+    },
+    {
+      "point": "Biology-based approaches are being explored to enhance soil fertility and crop yields without relying solely on conventional fertilizers.",
+      "whyInNews": "The concept of leveraging biological processes for sustainable farming is gaining traction as a key strategy in addressing food security challenges.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/can-biological-inputs-deliver-consistent-results-across-different-soil-and-climatic-conditions/article71755311.ece"
+    },
+    {
+      "point": "ISRO has invited Indian industries to develop a Human Spaceflight Analog Simulation Facility in Bengaluru.",
+      "whyInNews": "This reflects ongoing efforts within India’s space sector and potential for private sector involvement.",
+      "gs": "GS3",
+      "topic": "Sci-Tech",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
+    },
+    {
+      "point": "The ozone hole reached an area of 27.3 million sq km on September 20th, highlighting continued vulnerability despite progress.",
+      "whyInNews": "This event underscores the ongoing need for monitoring and potential adjustments to international agreements like the Montreal Protocol.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
+    },
+    {
+      "point": "Tamasha artists are facing hardships due to drought-induced income loss and logistical challenges associated with their itinerant performances.",
+      "whyInNews": "The story underscores the vulnerability of traditional art forms and the impact of environmental factors on livelihoods in rural Maharashtra.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/photos/news-in-frames-the-struggle-behind-the-scenes/article71756828.ece"
+    },
+    {
+      "point": "The Jute Commissioner has imposed stock limits on raw jute to improve availability amidst rising prices.",
+      "whyInNews": "This reflects government intervention in commodity markets and potential impacts on the jute industry stakeholders.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/amid-raw-jute-price-volatility-jute-commissioner-imposes-stock-limits-for-improving-availability/article71755042.ece"
+    },
+    {
+      "point": "Rising levels of volatile organic compounds (VOCs) are being detected in forests and gardens as a result of changing climatic conditions.",
+      "whyInNews": "This highlights the emerging impact of climate change on atmospheric chemistry and potentially affects biodiversity monitoring efforts.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
+    },
+    {
+      "point": "Delhi-based Driftbolt is utilizing 3D printing to produce footwear tailored to individual foot shapes.",
+      "whyInNews": "The story demonstrates a shift towards customized manufacturing and potentially disruptive technologies within the Indian footwear industry.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/life-and-style/fashion/can-3d-printing-change-the-way-we-make-shoes-this-delhi-footwear-brand-seems-to-think-so/article71714937.ece"
+    },
+    {
+      "point": "The Madras High Court's interpretation of the monument's status was challenged by Tamil Nadu, raising questions about judicial overreach and Centre-State relations.",
+      "whyInNews": "This highlights a critical legal battle involving religious heritage and constitutional authority.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/indefensible-defiance-on-tamil-nadu-and-courts-thirupparankundram-order/article71747044.ece"
+    },
+    {
+      "point": "The U.S. has reverted to initial tariff framework on Indian goods during trade negotiations.",
+      "whyInNews": "This reflects ongoing tensions between the two countries regarding tariffs and represents a key development in India’s bilateral trade policy.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/experts-say-new-us-tariffs-do-not-pose-substantial-threat-india-should-not-rush-into-trade-deal/article71746007.ece"
+    },
+    {
+      "point": "The FinMin report highlights potential upside inflationary pressures in India stemming from the base effect and anticipated El Niño conditions.",
+      "whyInNews": "Continued geopolitical instability in West Asia is a significant driver of volatile oil prices impacting India’s import bills.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/upcoming-inflation-prints-may-face-upside-risks-due-to-base-effect-el-nino-wedding-demands-finmin-report/article71754621.ece"
+    },
+    {
+      "point": "India welcomed a $50 million pledge from the COP31 Climate Fund.",
+      "whyInNews": "The announcement reflects ongoing negotiations regarding financial support for adaptation measures in vulnerable nations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/cop31-india-welcomes-50-million-climate-fund-pledge-says-adaptation-needs-far-greater/article71750462.ece"
+    },
+    {
+      "point": "Thousands of OBC associations have staged protests demanding the Government address concerns about the method used for calculating caste demographics in Census 2027.",
+      "whyInNews": "The protest highlights a potential challenge to India’s census methodology and its implications for representation and data-driven policy.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece"
+    },
+    {
+      "point": "The United States has imposed new tariffs on goods imported from India.",
+      "whyInNews": "This action raises concerns about escalating trade tensions and their impact on the bilateral economic relationship.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/pressure-tactics-on-the-new-us-tariffs-on-india/article71747021.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1986,
+      "point": "The Surinamese military attacks the village of Moiwana during the Suriname Guerrilla War, killing at least 39 civilians, mostly women and children.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1963,
+      "point": "U.S. President Lyndon B. Johnson establishes the Warren Commission to investigate the assassination of President John F. Kennedy.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1952,
+      "point": "U.S. President-elect Dwight D. Eisenhower fulfills a campaign promise by traveling to Korea to find out what can be done to end the conflict.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1929,
+      "point": "U.S. Admiral Richard E. Byrd leads the first expedition to fly over the South Pole.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1864,
+      "point": "American Civil War: The Confederate Army of Tennessee misses an opportunity to crush the Union Army of the Ohio in the Battle of Spring Hill during the Franklin–Nashville campaign.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1847,
+      "point": "Missionaries Dr. Marcus Whitman, his wife Narcissa, and 15 others are killed by Cayuse and Umatilla Indians, causing the Cayuse War.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1807,
+      "point": "John VI of Portugal flees Lisbon from advancing Napoleonic forces during the Peninsular War, transferring the Portuguese court to Brazil.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1612,
+      "point": "The Battle of Swally takes place, which loosens the Portuguese Empire's hold on India.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1198,
+      "point": "Al-Mansur becomes Ayyubid Sultan of Egypt following the death of his father Al-Aziz Uthman in a hunting accident. As al-Mansur is still under-age, his ministers invite his uncle Al-Afdal to act as regent.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1947,
+      "point": "The United Nations General Assembly voted to approve the Partition Plan for Palestine, a plan to resolve the Arab–Israeli conflict in Mandatory Palestine by separating the territory into Jewish and Arab states.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
+    "Russia has unveiled a new nuclear-powered submarine designed to enhance its retaliatory strike capability.",
+    "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks.",
+    "The United States has imposed new tariffs on goods imported from India.",
+    "A Turkish-operated cargo ship, the Halima, sank off the coast of Cuba due to an unknown cause.",
+    "India and the UAE have agreed to accelerate co-development and co-production of next generation defense equipment."
+  ]
+}
