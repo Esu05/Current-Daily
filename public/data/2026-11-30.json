@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-30",
+  "currentAffairs": [
+    {
+      "point": "The Supreme Court has directed the Food Safety Standards Authority of India (FSSAI) to implement its directions immediately.",
+      "whyInNews": "This highlights a key regulatory body and underscores urgent compliance with court orders concerning food safety standards.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece"
+    },
+    {
+      "point": "Pedro Sánchez’s Socialist Party came second in the recent Spanish elections, leading to his conceding defeat as Prime Minister.",
+      "whyInNews": "This signifies a shift in Spain's political landscape and potential changes in its foreign policy direction.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece"
+    },
+    {
+      "point": "The United States has proposed tariffs of up to 25% on imports from India.",
+      "whyInNews": "This development signals a potential disruption in the bilateral trade relationship between the two countries and could trigger further negotiations.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece"
+    },
+    {
+      "point": "The RBI is expected to continue raising interest rates ahead.",
+      "whyInNews": "This development directly influences macroeconomic indicators crucial for the exam.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-growth-seen-near-8-again-with-more-rate-hikes-ahead/article71759590.ece"
+    },
+    {
+      "point": "A new cardinal fish species, Siphamia bengalensis, was identified off Chennai's coast and named after the Bay of Bengal.",
+      "whyInNews": "The discovery highlights a previously unknown biodiversity hotspot within India’s coastal waters.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece"
+    },
+    {
+      "point": "Parliament is scheduled to table a Constitutional Amendment Bill related to the Delimitation Commission's recommendations.",
+      "whyInNews": "The NDA’s confidence in securing a large number of votes indicates potential changes to constituency boundaries ahead of elections.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+    },
+    {
+      "point": "The amended Mining Law seeks to accelerate mineral extraction by reducing regulatory hurdles and potentially impacting revenue distribution models.",
+      "whyInNews": "Concerns are being raised about the potential impact of relaxed regulations on environmental safeguards and equitable development in mining-affected regions.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece"
+    },
+    {
+      "point": "Houthi missile attacks on Riyadh airport and energy sites have triggered heightened security alerts across the Kingdom of Saudi Arabia.",
+      "whyInNews": "This reflects ongoing instability in the Arabian Peninsula with potential ramifications for regional peace and India’s maritime security.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece"
+    },
+    {
+      "point": "The initiative aims to assess the common person's comprehension of complex legal documents like insurance policy terms.",
+      "whyInNews": "It addresses a fundamental problem of information asymmetry and potential exploitation within the financial services sector.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/fine-print-case-of-the-material-fact/article71756782.ece"
+    },
+    {
+      "point": "UNCTAD reports that seaborne trade experienced zero growth in 2026 due to shipping disruptions and higher costs.",
+      "whyInNews": "This reflects a critical trend impacting global supply chains and India’s export-oriented economy.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/zero-growth-for-seaborne-trade-in-2026/article71758654.ece"
+    },
+    {
+      "point": "The Indian government has approved 12 domestic semiconductor manufacturing units under the Semicon India programme.",
+      "whyInNews": "This marks a significant step towards reducing reliance on imports and fostering self-sufficiency in this strategically important sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece"
+    },
+    {
+      "point": "The ozone hole reached its largest size in a decade, measured at 27.3 million sq km on September 20th.",
+      "whyInNews": "This reflects the ongoing impact of global efforts to phase out harmful chemicals under the Montreal Protocol.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
+    },
+    {
+      "point": "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
+      "whyInNews": "Delimitation is a sensitive process involving significant political ramifications and requires careful consideration of diverse viewpoints.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece"
+    },
+    {
+      "point": "Banks are legally obligated to resolve phishing complaints within 90 days and determine liability for customer losses.",
+      "whyInNews": "The case underscores the vulnerability of customers to fraud and the bank’s responsibility in mitigating such risks.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece"
+    },
+    {
+      "point": "The increasing concentrations of volatile organic compounds (VOCs) in the atmosphere are being influenced by ongoing climate change patterns.",
+      "whyInNews": "This reflects a novel scientific observation regarding the impact of global warming on air quality and atmospheric chemistry.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 2021,
+      "point": "Barbados becomes a republic.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1999,
+      "point": "In Seattle, United States, demonstrations against a World Trade Organization meeting by anti-globalization protesters catch police unprepared and force the cancellation of opening ceremonies.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1999,
+      "point": "British Aerospace and Marconi Electronic Systems merge to form BAE Systems, Europe's largest defense contractor and the fourth largest aerospace firm in the world.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1995,
+      "point": "U.S. President Bill Clinton visits Northern Ireland and speaks in favor of the \"Northern Ireland peace process\" to a huge rally at Belfast City Hall; he calls IRA fighters \"yesterday's men\".",
+      "gs": "GS1"
+    },
+    {
+      "year": 1947,
+      "point": "Civil War in Mandatory Palestine begins, leading up to the creation of the State of Israel and the 1948 Arab–Israeli War.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1942,
+      "point": "World War II: Battle of Tassafaronga; A smaller squadron of Imperial Japanese Navy destroyers led by Raizō Tanaka defeats a U.S. Navy cruiser force under Carleton H. Wright.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1940,
+      "point": "World War II: Signing of the Sino-Japanese Treaty of 1940 between the Empire of Japan and the newly formed Wang Jingwei-led Reorganized National Government of the Republic of China. This treaty was considered so unfair...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1916,
+      "point": "Costa Rica signs the Buenos Aires Convention, a copyright treaty.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1853,
+      "point": "Russian warships led by Pavel Nakhimov destroyed an Ottoman fleet of frigates at the Battle of Sinop, prompting France and the United Kingdom to enter the Crimean War.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1803,
+      "point": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
+    "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks.",
+    "Biology-based approaches are being explored to enhance soil fertility and crop yields without relying solely on conventional fertilizers.",
+    "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
+    "Russia has unveiled a new nuclear-powered submarine designed to enhance its retaliatory strike capability.",
+    "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks."
+  ]
+}
