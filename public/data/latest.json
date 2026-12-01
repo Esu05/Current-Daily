@@ -1,6 +1,70 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "currentAffairs": [
+    {
+      "point": "Increasing instances of technology-driven crimes against women highlight vulnerabilities within the legal system and require policy intervention.",
+      "whyInNews": "The summary explicitly states that these are ‘frequent’ – indicating a developing trend demanding attention.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece"
+    },
+    {
+      "point": "The MEA has confirmed that negotiations between India and the United States regarding a comprehensive trade agreement are at an advanced stage.",
+      "whyInNews": "This reflects ongoing efforts to strengthen economic ties with a key global partner.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-us-trade-deal-at-an-advanced-stage-mea/article71764899.ece"
+    },
+    {
+      "point": "United Forum calls for a strike against IDBI Bank privatization and demands a Joint Parliamentary Committee investigation.",
+      "whyInNews": "The forum’s action highlights growing opposition to government policies regarding financial institutions and raises questions about transparency and accountability.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/united-forum-calls-for-strikeon-3-decemberagainst-idbi-bank-privatisation/article71764376.ece"
+    },
+    {
+      "point": "The Ministry of Road Transport & Highways (MoRTH) has mandated emergency equipment for Type B, C, and D ambulances from July 2027.",
+      "whyInNews": "This reflects a proactive approach to improving healthcare response during emergencies.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/morth-mandates-emergency-safety-and-rescue-equipment-in-ambulances-from-july-2027/article71764823.ece"
+    },
+    {
+      "point": "Several countries, including major economies, are pushing for the release of the next IPCC assessment report to inform climate policy.",
+      "whyInNews": "The disagreement among nations regarding the timing and content of the IPCC reports reflects broader challenges in achieving global consensus on climate action.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/scientists-urge-end-to-impasse-over-ipcc-climate-reports/article71764643.ece"
+    },
+    {
+      "point": "Gross GST mop-up increased by 15% to ₹16.94 lakh crore during April-November FY27.",
+      "whyInNews": "This reflects the impact of the festive season on consumer demand and government tax collection.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece"
+    },
+    {
+      "point": "Crisil has upgraded India’s FY27 GDP growth estimates to 7.3% based on the current fiscal's performance.",
+      "whyInNews": "This revision reflects a positive outlook for India’s economic trajectory and is crucial for understanding macroeconomic trends.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/crisil-ups-indias-fy27-gdp-growth-estimates-to-73/article71764636.ece"
+    },
+    {
+      "point": "Supriya Sule defended her party’s support for women's quota bills despite government objections.",
+      "whyInNews": "This reflects ongoing debates within the Parliament regarding reservation policies and their implementation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/it-is-about-country-not-a-congress-bjp-fight-supriya-sule-defends-support-for-women-quota-bills/article71764747.ece"
+    },
     {
       "point": "The Supreme Court has directed the Food Safety Standards Authority of India (FSSAI) to implement its directions immediately.",
       "whyInNews": "This highlights a key regulatory body and underscores urgent compliance with court orders concerning food safety standards.",
@@ -10,44 +74,36 @@
       "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece"
     },
     {
-      "point": "Pedro Sánchez’s Socialist Party came second in the recent Spanish elections, leading to his conceding defeat as Prime Minister.",
-      "whyInNews": "This signifies a shift in Spain's political landscape and potential changes in its foreign policy direction.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece"
-    },
-    {
-      "point": "The United States has proposed tariffs of up to 25% on imports from India.",
-      "whyInNews": "This development signals a potential disruption in the bilateral trade relationship between the two countries and could trigger further negotiations.",
+      "point": "The National Payments Corporation of India (NPCI) reported a decline in UPI transaction volume and value following a peak during the festive season.",
+      "whyInNews": "This reflects shifts in consumer behavior and payment preferences within the rapidly growing digital payments landscape.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece"
+      "url": "https://www.thehindu.com/business/Economy/upi-transactions-ease-from-festive-high-to-3113-lakh-crore-in-november/article71764209.ece"
     },
     {
-      "point": "The RBI is expected to continue raising interest rates ahead.",
-      "whyInNews": "This development directly influences macroeconomic indicators crucial for the exam.",
+      "point": "India increased imports of West Asian and South American crude oil in November 2026 due to rising Russian barrel prices.",
+      "whyInNews": "This reflects a shift in sourcing strategies driven by economic factors.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/india-growth-seen-near-8-again-with-more-rate-hikes-ahead/article71759590.ece"
+      "url": "https://www.thehindubusinessline.com/economy/india-imports-more-west-asian-south-american-crude-in-november-as-russian-barrels-turn-expensive/article71764646.ece"
     },
     {
-      "point": "A new cardinal fish species, Siphamia bengalensis, was identified off Chennai's coast and named after the Bay of Bengal.",
-      "whyInNews": "The discovery highlights a previously unknown biodiversity hotspot within India’s coastal waters.",
+      "point": "The strongest El Niño since 1997 is underway, forecast to alter atmospheric circulation patterns globally.",
+      "whyInNews": "Climatologists are monitoring this event due to its potential impact on rainfall and temperature trends across various regions.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece"
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece"
     },
     {
-      "point": "Parliament is scheduled to table a Constitutional Amendment Bill related to the Delimitation Commission's recommendations.",
-      "whyInNews": "The NDA’s confidence in securing a large number of votes indicates potential changes to constituency boundaries ahead of elections.",
+      "point": "Congress MP denied travel to Delhi amidst a special Parliament session on delimitation.",
+      "whyInNews": "This highlights potential disruptions in parliamentary proceedings and raises questions about political access and accountability.",
       "gs": "GS2",
       "topic": "Polity",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
     },
     {
       "point": "The amended Mining Law seeks to accelerate mineral extraction by reducing regulatory hurdles and potentially impacting revenue distribution models.",
@@ -58,128 +114,67 @@
       "url": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece"
     },
     {
-      "point": "Houthi missile attacks on Riyadh airport and energy sites have triggered heightened security alerts across the Kingdom of Saudi Arabia.",
-      "whyInNews": "This reflects ongoing instability in the Arabian Peninsula with potential ramifications for regional peace and India’s maritime security.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece"
-    },
-    {
-      "point": "The initiative aims to assess the common person's comprehension of complex legal documents like insurance policy terms.",
-      "whyInNews": "It addresses a fundamental problem of information asymmetry and potential exploitation within the financial services sector.",
-      "gs": "GS2",
-      "topic": "Social Justice",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/fine-print-case-of-the-material-fact/article71756782.ece"
-    },
-    {
-      "point": "UNCTAD reports that seaborne trade experienced zero growth in 2026 due to shipping disruptions and higher costs.",
-      "whyInNews": "This reflects a critical trend impacting global supply chains and India’s export-oriented economy.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/zero-growth-for-seaborne-trade-in-2026/article71758654.ece"
-    },
-    {
-      "point": "The Indian government has approved 12 domestic semiconductor manufacturing units under the Semicon India programme.",
-      "whyInNews": "This marks a significant step towards reducing reliance on imports and fostering self-sufficiency in this strategically important sector.",
+      "point": "Brazil’s Finance Minister has been appointed following a shift in government policy regarding social spending and fiscal discipline.",
+      "whyInNews": "The appointment is generating market reaction and highlighting potential challenges for Brazil's economic stability.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece"
-    },
-    {
-      "point": "The ozone hole reached its largest size in a decade, measured at 27.3 million sq km on September 20th.",
-      "whyInNews": "This reflects the ongoing impact of global efforts to phase out harmful chemicals under the Montreal Protocol.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
-    },
-    {
-      "point": "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
-      "whyInNews": "Delimitation is a sensitive process involving significant political ramifications and requires careful consideration of diverse viewpoints.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece"
-    },
-    {
-      "point": "Banks are legally obligated to resolve phishing complaints within 90 days and determine liability for customer losses.",
-      "whyInNews": "The case underscores the vulnerability of customers to fraud and the bank’s responsibility in mitigating such risks.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece"
-    },
-    {
-      "point": "The increasing concentrations of volatile organic compounds (VOCs) in the atmosphere are being influenced by ongoing climate change patterns.",
-      "whyInNews": "This reflects a novel scientific observation regarding the impact of global warming on air quality and atmospheric chemistry.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
+      "url": "https://www.thehindu.com/news/international/lula-picks-banker-trabuco-to-balance-fiscal-discipline-with-social-spending/article71764712.ece"
     }
   ],
   "history": [
     {
-      "year": 2021,
-      "point": "Barbados becomes a republic.",
+      "year": 1991,
+      "point": "Cold War: Ukrainian voters overwhelmingly approve a referendum for independence from the Soviet Union.",
       "gs": "GS1"
     },
     {
-      "year": 1999,
-      "point": "In Seattle, United States, demonstrations against a World Trade Organization meeting by anti-globalization protesters catch police unprepared and force the cancellation of opening ceremonies.",
+      "year": 1971,
+      "point": "Cambodian Civil War: Khmer Rouge rebels intensify assaults on Cambodian government positions, forcing their retreat from Kompong Thmar and nearby Ba Ray.",
       "gs": "GS1"
     },
     {
-      "year": 1999,
-      "point": "British Aerospace and Marconi Electronic Systems merge to form BAE Systems, Europe's largest defense contractor and the fourth largest aerospace firm in the world.",
+      "year": 1960,
+      "point": "Patrice Lumumba is arrested by Mobutu Sese Seko's men on the banks of the Sankuru River, for inciting the army to rebellion.",
       "gs": "GS1"
     },
     {
-      "year": 1995,
-      "point": "U.S. President Bill Clinton visits Northern Ireland and speaks in favor of the \"Northern Ireland peace process\" to a huge rally at Belfast City Hall; he calls IRA fighters \"yesterday's men\".",
+      "year": 1952,
+      "point": "The New York Daily News reports the news of Christine Jorgensen, the first notable case of sex reassignment surgery.",
       "gs": "GS1"
     },
     {
-      "year": 1947,
-      "point": "Civil War in Mandatory Palestine begins, leading up to the creation of the State of Israel and the 1948 Arab–Israeli War.",
+      "year": 1939,
+      "point": "The Soviet Union establishes the Finnish Democratic Republic puppet state in Terijoki.",
       "gs": "GS1"
     },
     {
-      "year": 1942,
-      "point": "World War II: Battle of Tassafaronga; A smaller squadron of Imperial Japanese Navy destroyers led by Raizō Tanaka defeats a U.S. Navy cruiser force under Carleton H. Wright.",
+      "year": 1918,
+      "point": "Transylvania unites with Romania, following the incorporation of Bessarabia (March 27) and Bukovina (November 28) and thus concluding the Great Union.",
       "gs": "GS1"
     },
     {
-      "year": 1940,
-      "point": "World War II: Signing of the Sino-Japanese Treaty of 1940 between the Empire of Japan and the newly formed Wang Jingwei-led Reorganized National Government of the Republic of China. This treaty was considered so unfair...",
+      "year": 1913,
+      "point": "The Buenos Aires Metro, the first underground railway system in the Southern Hemisphere and in Latin America, begins operation.",
       "gs": "GS1"
     },
     {
-      "year": 1916,
-      "point": "Costa Rica signs the Buenos Aires Convention, a copyright treaty.",
+      "year": 1862,
+      "point": "American Civil War: In his second State of the Union Address, President Abraham Lincoln reaffirms the necessity of ending slavery as ordered ten weeks earlier in the Emancipation Proclamation.",
       "gs": "GS1"
     },
     {
-      "year": 1853,
-      "point": "Russian warships led by Pavel Nakhimov destroyed an Ottoman fleet of frigates at the Battle of Sinop, prompting France and the United Kingdom to enter the Crimean War.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1803,
-      "point": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
+      "year": 1824,
+      "point": "United States presidential election: Since no candidate received a majority of the total electoral college votes in the election, the United States House of Representatives is given the task of deciding the winner in...",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "The Supreme Court has directed the Food Safety Standards Authority of India (FSSAI) to implement its directions immediately.",
+    "Pedro Sánchez’s Socialist Party came second in the recent Spanish elections, leading to his conceding defeat as Prime Minister.",
+    "The United States has proposed tariffs of up to 25% on imports from India.",
     "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
     "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks.",
-    "Biology-based approaches are being explored to enhance soil fertility and crop yields without relying solely on conventional fertilizers.",
-    "The government has acknowledged the need for broad consensus before proceeding with Lok Sabha constituency delimitation.",
-    "Russia has unveiled a new nuclear-powered submarine designed to enhance its retaliatory strike capability.",
-    "The Reserve Bank of India (RBI) has reduced the daily Cash Reserve Ratio (CRR) maintenance to 90% for banks."
+    "Biology-based approaches are being explored to enhance soil fertility and crop yields without relying solely on conventional fertilizers."
   ]
 }
