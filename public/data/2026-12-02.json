@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-02",
+  "currentAffairs": [
+    {
+      "point": "The Supreme Court has ruled that States cannot use the Socio-Economic Caste (SECC) survey data to condition welfare benefits or governance decisions.",
+      "whyInNews": "This decision sets a crucial precedent regarding the relationship between state power and social inclusion in India.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/intended-consequences-on-states-welfare-and-the-sir/article71766328.ece"
+    },
+    {
+      "point": "A Russian missile strike resulted in six fatalities at a Kharkiv bus station.",
+      "whyInNews": "This highlights the continued intensity of the conflict and its impact on civilian populations.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece"
+    },
+    {
+      "point": "The National Critical Mineral Mission proposes the creation of four critical mineral processing parks in Andhra Pradesh, Odisha, Gujarat and Maharashtra.",
+      "whyInNews": "This reflects a deliberate government strategy to bolster domestic mineral production and reduce import dependence.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
+    },
+    {
+      "point": "Assam’s tea production is expected to decline by 5% this year owing to reduced rainfall.",
+      "whyInNews": "This directly affects a significant agricultural commodity and its associated regional economy.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-tea-production-to-take-a-hit-on-lower-rainfall-this-year/article71769702.ece"
+    },
+    {
+      "point": "Students from eight schools across Visakhapatnam showcased sustainable cooling models at the BrainyBotz AROHA 2026 STEM expo.",
+      "whyInNews": "The event demonstrates efforts to promote innovation and sustainability in education within India.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece"
+    },
+    {
+      "point": "The Satna accident highlights the significant role of driver competency in road traffic accidents.",
+      "whyInNews": "This incident underscores a systemic failure to adequately address driver training and assessment within India’s broader road safety strategy.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece"
+    },
+    {
+      "point": "Heavy rainfall has caused extensive damage and displacement of people in the war-battered Gaza Strip.",
+      "whyInNews": "The event highlights a major humanitarian crisis impacting a region with significant geopolitical ramifications.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece"
+    },
+    {
+      "point": "India's coal production increased by 4.2% to 96.6 MT in November.",
+      "whyInNews": "This reflects the sector’s contribution to overall energy supply and highlights shifts in demand within the power sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece"
+    },
+    {
+      "point": "Two parties are vying for a stake in SpiceJet due to the airline's shrinking operations and mounting financial pressures.",
+      "whyInNews": "The government’s unconvinced stance reflects concerns about systemic risks within the aviation sector and potential implications for economic stability.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced/article71770267.ece"
+    },
+    {
+      "point": "The European Union has rejected the Antalya Pact, citing the absence of a commitment to transitioning away from fossil fuels.",
+      "whyInNews": "This reflects ongoing tensions within international climate negotiations and raises questions about global efforts to combat climate change.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/deciphering-the-outcome-of-cop31/article71766617.ece"
+    },
+    {
+      "point": "Parliament held a special session to discuss the delimitation exercise and associated bills.",
+      "whyInNews": "The session highlights ongoing tensions between BJP and opposition parties regarding constitutional amendments and their potential impact on electoral processes.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
+    },
+    {
+      "point": "Increasing instances of technology-driven crimes against women highlight vulnerabilities within the legal system and require policy intervention.",
+      "whyInNews": "The summary explicitly states that these are ‘frequent’ – indicating a developing trend demanding attention.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece"
+    },
+    {
+      "point": "The government has increased the price of both commercial LPG and Aviation Turbine Fuel (ATF).",
+      "whyInNews": "These increases will directly affect household budgets and transportation costs across India.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece"
+    },
+    {
+      "point": "India’s rice procurement has decreased by 10% across several key producing states.",
+      "whyInNews": "The reduction highlights potential challenges in achieving national food security targets and necessitates policy adjustments.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece"
+    },
+    {
+      "point": "China conducted a new space weapon test in orbit during October, confirmed by the Pentagon.",
+      "whyInNews": "This highlights China’s growing capabilities and potential threats to satellite operations and national security.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1990,
+      "point": "Space Shuttle Columbia is launched on STS-35, carrying the ASTRO-1 spacelab observatory.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1988,
+      "point": "Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1982,
+      "point": "At the University of Utah, Barney Clark becomes the first person to receive a permanent artificial heart.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1971,
+      "point": "Abu Dhabi, Ajman, Fujairah, Sharjah, Dubai, and Umm al-Quwain form the United Arab Emirates.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1962,
+      "point": "Vietnam War: After a trip to Vietnam at the request of U.S. President John F. Kennedy, U.S. Senate Majority Leader Mike Mansfield becomes the first American official to comment adversely on the war's progress.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1961,
+      "point": "In a nationally broadcast speech, Cuban leader Fidel Castro declares that he is a Marxist–Leninist and that Cuba will adopt Communism.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1957,
+      "point": "United Nations Security Council Resolution 126 relating to the Kashmir conflict is adopted.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1950,
+      "point": "Korean War: The Battle of the Ch'ongch'on River ends with a decisive Chinese victory and UN forces are completely expelled from North Korea.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1851,
+      "point": "French President Louis-Napoléon Bonaparte overthrows the Second Republic.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1766,
+      "point": "Swedish parliament approves the Swedish Freedom of the Press Act and implements it as a ground law, thus being first in the world with freedom of speech.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "Increasing instances of technology-driven crimes against women highlight vulnerabilities within the legal system and require policy intervention.",
+    "The MEA has confirmed that negotiations between India and the United States regarding a comprehensive trade agreement are at an advanced stage.",
+    "United Forum calls for a strike against IDBI Bank privatization and demands a Joint Parliamentary Committee investigation.",
+    "The Supreme Court has directed the Food Safety Standards Authority of India (FSSAI) to implement its directions immediately.",
+    "Pedro Sánchez’s Socialist Party came second in the recent Spanish elections, leading to his conceding defeat as Prime Minister.",
+    "The United States has proposed tariffs of up to 25% on imports from India."
+  ]
+}
