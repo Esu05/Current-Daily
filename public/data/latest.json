@@ -1,185 +1,182 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "currentAffairs": [
     {
-      "point": "The Supreme Court has ruled that States cannot use the Socio-Economic Caste (SECC) survey data to condition welfare benefits or governance decisions.",
-      "whyInNews": "This decision sets a crucial precedent regarding the relationship between state power and social inclusion in India.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/intended-consequences-on-states-welfare-and-the-sir/article71766328.ece"
-    },
-    {
-      "point": "A Russian missile strike resulted in six fatalities at a Kharkiv bus station.",
-      "whyInNews": "This highlights the continued intensity of the conflict and its impact on civilian populations.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece"
-    },
-    {
-      "point": "The National Critical Mineral Mission proposes the creation of four critical mineral processing parks in Andhra Pradesh, Odisha, Gujarat and Maharashtra.",
-      "whyInNews": "This reflects a deliberate government strategy to bolster domestic mineral production and reduce import dependence.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
-    },
-    {
-      "point": "Assam’s tea production is expected to decline by 5% this year owing to reduced rainfall.",
-      "whyInNews": "This directly affects a significant agricultural commodity and its associated regional economy.",
-      "gs": "GS3",
-      "topic": "Agriculture",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-tea-production-to-take-a-hit-on-lower-rainfall-this-year/article71769702.ece"
-    },
-    {
-      "point": "Students from eight schools across Visakhapatnam showcased sustainable cooling models at the BrainyBotz AROHA 2026 STEM expo.",
-      "whyInNews": "The event demonstrates efforts to promote innovation and sustainability in education within India.",
-      "gs": "GS2",
-      "topic": "Governance",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece"
-    },
-    {
-      "point": "The Satna accident highlights the significant role of driver competency in road traffic accidents.",
-      "whyInNews": "This incident underscores a systemic failure to adequately address driver training and assessment within India’s broader road safety strategy.",
-      "gs": "GS3",
-      "topic": "Disaster",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece"
-    },
-    {
-      "point": "Heavy rainfall has caused extensive damage and displacement of people in the war-battered Gaza Strip.",
-      "whyInNews": "The event highlights a major humanitarian crisis impacting a region with significant geopolitical ramifications.",
-      "gs": "GS3",
-      "topic": "Disaster",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece"
-    },
-    {
-      "point": "India's coal production increased by 4.2% to 96.6 MT in November.",
-      "whyInNews": "This reflects the sector’s contribution to overall energy supply and highlights shifts in demand within the power sector.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece"
-    },
-    {
-      "point": "Two parties are vying for a stake in SpiceJet due to the airline's shrinking operations and mounting financial pressures.",
-      "whyInNews": "The government’s unconvinced stance reflects concerns about systemic risks within the aviation sector and potential implications for economic stability.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced/article71770267.ece"
-    },
-    {
-      "point": "The European Union has rejected the Antalya Pact, citing the absence of a commitment to transitioning away from fossil fuels.",
-      "whyInNews": "This reflects ongoing tensions within international climate negotiations and raises questions about global efforts to combat climate change.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/deciphering-the-outcome-of-cop31/article71766617.ece"
-    },
-    {
-      "point": "Parliament held a special session to discuss the delimitation exercise and associated bills.",
-      "whyInNews": "The session highlights ongoing tensions between BJP and opposition parties regarding constitutional amendments and their potential impact on electoral processes.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
-    },
-    {
-      "point": "Increasing instances of technology-driven crimes against women highlight vulnerabilities within the legal system and require policy intervention.",
-      "whyInNews": "The summary explicitly states that these are ‘frequent’ – indicating a developing trend demanding attention.",
+      "point": "The UNDP 2026 Human Development Report emphasizes the need for addressing inequality within India's human development progress.",
+      "whyInNews": "It frames the report’s core finding – that India needs to tackle inequalities alongside its broader developmental goals.",
       "gs": "GS2",
       "topic": "Social Justice",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece"
+      "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
     },
     {
-      "point": "The government has increased the price of both commercial LPG and Aviation Turbine Fuel (ATF).",
-      "whyInNews": "These increases will directly affect household budgets and transportation costs across India.",
+      "point": "The US has passed a bill to overhaul federal environmental permitting for energy and infrastructure projects.",
+      "whyInNews": "This signifies a shift in global regulatory approaches towards faster project approvals, potentially impacting India’s own infrastructure development timelines.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece"
+      "url": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece"
     },
     {
-      "point": "India’s rice procurement has decreased by 10% across several key producing states.",
-      "whyInNews": "The reduction highlights potential challenges in achieving national food security targets and necessitates policy adjustments.",
+      "point": "The Mineral Exchange of India has received its first applicant, signaling early interest in the government’s strategy for mineral trading.",
+      "whyInNews": "This marks a crucial step in establishing a new regulatory framework and potentially reshaping India's approach to critical minerals.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/mineral-exchange-draws-first-applicant-centre-expects-more-before-december-17-deadline/article71773850.ece"
+    },
+    {
+      "point": "Halder Venture has invested in InQube Technologies for organic rice production using agri-tech solutions.",
+      "whyInNews": "The investment reflects a growing trend towards sustainable agriculture and technological innovation within the Indian agricultural sector.",
       "gs": "GS3",
       "topic": "Agriculture",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece"
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/agri-staples-company-halder-venture-to-leverage-agri-tech-to-trim-cost-of-organic-rice-production/article71773645.ece"
     },
     {
-      "point": "China conducted a new space weapon test in orbit during October, confirmed by the Pentagon.",
-      "whyInNews": "This highlights China’s growing capabilities and potential threats to satellite operations and national security.",
-      "gs": "GS3",
-      "topic": "Security",
+      "point": "A melanistic leopard cub was sighted in Bandipur National Park, Karnataka, sparking renewed interest in these rare black panthers.",
+      "whyInNews": "The sighting draws attention to the prevalence of melanism within leopards and its implications for conservation efforts.",
+      "gs": "GS2",
+      "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece"
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece"
+    },
+    {
+      "point": "The UN reports that the strongest El Niño on record is set to peak in December-January, impacting global weather patterns.",
+      "whyInNews": "This highlights India’s vulnerability to climate change and necessitates preparedness measures.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
+    },
+    {
+      "point": "The Railway Ministry spent approximately three-quarters of its capital expenditure budget in the first ten months of fiscal year 2024.",
+      "whyInNews": "This highlights a substantial investment in India’s transport infrastructure and potential implications for economic growth.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/railway-ministry-spends-34th-of-capex-be-in-april-oct/article71773435.ece"
+    },
+    {
+      "point": "Astronomers are observing a decline in new star formations throughout the observable universe.",
+      "whyInNews": "This observation is prompting research into potential causes like changes in dark matter density or shifts in galaxy evolution.",
+      "gs": "GS3",
+      "topic": "Sci-Tech",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece"
+    },
+    {
+      "point": "India needs a producer-funded scheme to manage unused medicines due to inadequate current regulation of industrial discharges.",
+      "whyInNews": "The summary highlights the urgent need for systemic change in pharmaceutical waste management within India.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/health/make-the-maker-pay-why-india-needs-a-medicine-take-back-law/article71723285.ece"
+    },
+    {
+      "point": "U.P. Congress leader Ajay Rai was prevented from meeting protesting students by police under house arrest.",
+      "whyInNews": "This reflects a potential conflict between state authority and student activism regarding reservation policies.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-protests-rahul-gandhi-backs-students-accuses-bjp-of-attacking-reservations/article71773603.ece"
+    },
+    {
+      "point": "Senators pressed Jensen Huang on the illicit movement of Nvidia chips within global supply chains.",
+      "whyInNews": "This highlights vulnerabilities in critical technology imports and India’s dependence on foreign semiconductor manufacturing.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece"
+    },
+    {
+      "point": "India and the United States held discussions regarding a potential bilateral trade agreement.",
+      "whyInNews": "This reflects ongoing efforts to diversify India’s trading relationships and address concerns about dependence on specific markets.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece"
+    },
+    {
+      "point": "Level in the 178 major dams has dropped below 60% according to CWC data.",
+      "whyInNews": "This reflects a concerning trend of insufficient monsoon rainfall and its direct impact on India’s water resources.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/north-east-monsoon-has-failed-to-boost-reservoir-levels-so-far/article71773669.ece"
+    },
+    {
+      "point": "The research highlights the vulnerability of Andaman & Nicobar Islands' unique ecosystem to rising sea levels and coastal erosion.",
+      "whyInNews": "This news is timely given ongoing discussions about climate change adaptation strategies and India’s biodiversity conservation goals.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece"
+    },
+    {
+      "point": "Rohit Pawar stated he will not join the Sharad Pawar-led party, but all other options are open except joining the BJP.",
+      "whyInNews": "This reflects ongoing shifts in political allegiances and strategic considerations within Indian politics.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/ready-to-quit-as-mla-if-govt-accepts-14-demands-of-farmers-workers-youth-rohit-pawar/article71772155.ece"
     }
   ],
   "history": [
     {
-      "year": 1990,
-      "point": "Space Shuttle Columbia is launched on STS-35, carrying the ASTRO-1 spacelab observatory.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1988,
-      "point": "Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to head the government of a Muslim-majority state.",
+      "year": 1991,
+      "point": "Terry A. Anderson is released after seven years in captivity as a hostage in Beirut; he is the last and longest-held American hostage in Lebanon.",
       "gs": "GS1"
     },
     {
       "year": 1982,
-      "point": "At the University of Utah, Barney Clark becomes the first person to receive a permanent artificial heart.",
+      "point": "The China adopts its current constitution.",
       "gs": "GS1"
     },
     {
-      "year": 1971,
-      "point": "Abu Dhabi, Ajman, Fujairah, Sharjah, Dubai, and Umm al-Quwain form the United Arab Emirates.",
+      "year": 1965,
+      "point": "Launch of Gemini 7 with crew members Frank Borman and Jim Lovell. The Gemini 7 spacecraft was the passive target for the first crewed space rendezvous performed by the crew of Gemini 6A.",
       "gs": "GS1"
     },
     {
-      "year": 1962,
-      "point": "Vietnam War: After a trip to Vietnam at the request of U.S. President John F. Kennedy, U.S. Senate Majority Leader Mike Mansfield becomes the first American official to comment adversely on the war's progress.",
+      "year": 1949,
+      "point": "Sir Duncan George Stewart, governor of the Crown Colony of Sarawak, was fatally stabbed by a member of the Rukun 13.",
       "gs": "GS1"
     },
     {
-      "year": 1961,
-      "point": "In a nationally broadcast speech, Cuban leader Fidel Castro declares that he is a Marxist–Leninist and that Cuba will adopt Communism.",
+      "year": 1945,
+      "point": "By a vote of 65–7, the United States Senate approves United States participation in the United Nations. (The UN had been established on October 24, 1945.)",
       "gs": "GS1"
     },
     {
-      "year": 1957,
-      "point": "United Nations Security Council Resolution 126 relating to the Kashmir conflict is adopted.",
+      "year": 1917,
+      "point": "The Finnish Senate submits to the Parliament of Finland a proposal for the form of government of the Republic of Finland and issues a communication to Parliament declaring the independence of Finland.",
       "gs": "GS1"
     },
     {
-      "year": 1950,
-      "point": "Korean War: The Battle of the Ch'ongch'on River ends with a decisive Chinese victory and UN forces are completely expelled from North Korea.",
+      "year": 1893,
+      "point": "First Matabele War: A patrol of 34 British South Africa Company soldiers is ambushed and annihilated by more than 3,000 Matabele warriors on the Shangani River in Matabeleland.",
       "gs": "GS1"
     },
     {
-      "year": 1851,
-      "point": "French President Louis-Napoléon Bonaparte overthrows the Second Republic.",
+      "year": 1865,
+      "point": "North Carolina ratifies 13th Amendment to the U.S. Constitution, followed two days later by Georgia, and U.S. slaves were legally free within two weeks.",
       "gs": "GS1"
     },
     {
-      "year": 1766,
-      "point": "Swedish parliament approves the Swedish Freedom of the Press Act and implements it as a ground law, thus being first in the world with freedom of speech.",
+      "year": 1863,
+      "point": "American Civil War: Confederate General James Longstreet lifts his unsuccessful siege of Knoxville, Tennessee after failing to capture the city.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1804,
+      "point": "The United States House of Representatives adopts articles of impeachment against Supreme Court Justice Samuel Chase.",
       "gs": "GS1"
     }
   ],
   "revision": [
-    "Increasing instances of technology-driven crimes against women highlight vulnerabilities within the legal system and require policy intervention.",
-    "The MEA has confirmed that negotiations between India and the United States regarding a comprehensive trade agreement are at an advanced stage.",
-    "United Forum calls for a strike against IDBI Bank privatization and demands a Joint Parliamentary Committee investigation.",
-    "The Supreme Court has directed the Food Safety Standards Authority of India (FSSAI) to implement its directions immediately.",
-    "Pedro Sánchez’s Socialist Party came second in the recent Spanish elections, leading to his conceding defeat as Prime Minister.",
-    "The United States has proposed tariffs of up to 25% on imports from India."
+    "The Supreme Court has ruled that States cannot use the Socio-Economic Caste (SECC) survey data to condition welfare benefits or governance decisions.",
+    "A Russian missile strike resulted in six fatalities at a Kharkiv bus station.",
+    "The National Critical Mineral Mission proposes the creation of four critical mineral processing parks in Andhra Pradesh, Odisha, Gujarat and Maharashtra."
   ]
 }
