@@ -10,28 +10,52 @@
       "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
     },
     {
-      "point": "The US has passed a bill to overhaul federal environmental permitting for energy and infrastructure projects.",
-      "whyInNews": "This signifies a shift in global regulatory approaches towards faster project approvals, potentially impacting India’s own infrastructure development timelines.",
+      "point": "The Reserve Bank of India (RBI) has increased the repo rate by 50 basis points to 6%.",
+      "whyInNews": "This action reflects RBI’s efforts to manage inflation and maintain monetary policy stability.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece"
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
     },
     {
-      "point": "The Mineral Exchange of India has received its first applicant, signaling early interest in the government’s strategy for mineral trading.",
-      "whyInNews": "This marks a crucial step in establishing a new regulatory framework and potentially reshaping India's approach to critical minerals.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/mineral-exchange-draws-first-applicant-centre-expects-more-before-december-17-deadline/article71773850.ece"
-    },
-    {
-      "point": "Halder Venture has invested in InQube Technologies for organic rice production using agri-tech solutions.",
-      "whyInNews": "The investment reflects a growing trend towards sustainable agriculture and technological innovation within the Indian agricultural sector.",
+      "point": "Milma is revising its milk pouch sizes effective December 7th to align with current product offerings.",
+      "whyInNews": "This reflects ongoing adjustments in food supply chains and consumer demand within India.",
       "gs": "GS3",
       "topic": "Agriculture",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/agri-staples-company-halder-venture-to-leverage-agri-tech-to-trim-cost-of-organic-rice-production/article71773645.ece"
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/milma-to-reduce-milk-pouch-quantities-from-december-7/article71776593.ece"
+    },
+    {
+      "point": "The World Meteorological Organization (WMO) projects a sustained Supersized El Niño event into 2027, increasing the risk of extreme weather and associated food insecurity.",
+      "whyInNews": "This highlights an emerging global climate hazard with potentially severe consequences for India’s economy and vulnerable populations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece"
+    },
+    {
+      "point": "Former Chief Minister Amarinder Singh has rejoined the Indian National Congress party.",
+      "whyInNews": "This move reflects shifting political alliances in Punjab ahead of the 2027 Assembly polls and raises questions about the state’s opposition dynamics.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/amarinder-singh-returns-to-congress-from-bjp-a-timeline-of-key-political-developments-since-2017/article71776595.ece"
+    },
+    {
+      "point": "The RBI MPC announced a GDP growth projection of 7.9% for the current fiscal year, reflecting its assessment of the economy's resilience.",
+      "whyInNews": "This figure directly impacts macroeconomic policy and investment strategies.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
+    },
+    {
+      "point": "The Asian Development Bank (ADB) has approved loans to upgrade rural roads in Karnataka, supporting regional connectivity and agricultural productivity.",
+      "whyInNews": "This reflects ongoing government efforts to improve infrastructure and stimulate economic activity at the grassroots level.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/adb-approves-525-mn-loans-for-rural-roads-higher-education-projects-in-karnataka/article71776412.ece"
     },
     {
       "point": "A melanistic leopard cub was sighted in Bandipur National Park, Karnataka, sparking renewed interest in these rare black panthers.",
@@ -42,6 +66,30 @@
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece"
     },
     {
+      "point": "An emergency occurred at Russia’s main nuclear research centre resulting in fatalities.",
+      "whyInNews": "This highlights the vulnerability of critical infrastructure and could have wider implications for international security.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece"
+    },
+    {
+      "point": "The RBI has increased its FY27 GDP growth projection to 7.5%, citing resilient private consumption and a recovery in capex.",
+      "whyInNews": "This reflects the central bank’s assessment of India's economic outlook, influencing investment decisions and policy debates.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece"
+    },
+    {
+      "point": "The Supreme Court has validated the Income Tax Department’s demand against Tiger Global, setting a precedent for international taxation rules.",
+      "whyInNews": "This ruling clarifies India's tax residency framework and its approach to taxing multinational corporations operating within the country.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/post-tiger-global-ruling-by-sc-finmin-notifies-new-tax-residency-rules/article71776411.ece"
+    },
+    {
       "point": "The UN reports that the strongest El Niño on record is set to peak in December-January, impacting global weather patterns.",
       "whyInNews": "This highlights India’s vulnerability to climate change and necessitates preparedness measures.",
       "gs": "GS2",
@@ -50,76 +98,28 @@
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
     },
     {
-      "point": "The Railway Ministry spent approximately three-quarters of its capital expenditure budget in the first ten months of fiscal year 2024.",
-      "whyInNews": "This highlights a substantial investment in India’s transport infrastructure and potential implications for economic growth.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/railway-ministry-spends-34th-of-capex-be-in-april-oct/article71773435.ece"
-    },
-    {
-      "point": "Astronomers are observing a decline in new star formations throughout the observable universe.",
-      "whyInNews": "This observation is prompting research into potential causes like changes in dark matter density or shifts in galaxy evolution.",
-      "gs": "GS3",
-      "topic": "Sci-Tech",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece"
-    },
-    {
-      "point": "India needs a producer-funded scheme to manage unused medicines due to inadequate current regulation of industrial discharges.",
-      "whyInNews": "The summary highlights the urgent need for systemic change in pharmaceutical waste management within India.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/health/make-the-maker-pay-why-india-needs-a-medicine-take-back-law/article71723285.ece"
-    },
-    {
-      "point": "U.P. Congress leader Ajay Rai was prevented from meeting protesting students by police under house arrest.",
-      "whyInNews": "This reflects a potential conflict between state authority and student activism regarding reservation policies.",
+      "point": "The Bill’s process has sparked fears of manipulation for partisan advantage in constituency delineation.",
+      "whyInNews": "Delimitation is a periodic exercise to redraw constituencies based on population changes; this particular iteration is generating significant political debate.",
       "gs": "GS2",
       "topic": "Polity",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-protests-rahul-gandhi-backs-students-accuses-bjp-of-attacking-reservations/article71773603.ece"
+      "url": "https://www.thehindu.com/opinion/editorial/time-and-change-on-the-delimitation-bill/article71769520.ece"
     },
     {
-      "point": "Senators pressed Jensen Huang on the illicit movement of Nvidia chips within global supply chains.",
-      "whyInNews": "This highlights vulnerabilities in critical technology imports and India’s dependence on foreign semiconductor manufacturing.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece"
-    },
-    {
-      "point": "India and the United States held discussions regarding a potential bilateral trade agreement.",
-      "whyInNews": "This reflects ongoing efforts to diversify India’s trading relationships and address concerns about dependence on specific markets.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece"
-    },
-    {
-      "point": "Level in the 178 major dams has dropped below 60% according to CWC data.",
-      "whyInNews": "This reflects a concerning trend of insufficient monsoon rainfall and its direct impact on India’s water resources.",
-      "gs": "GS3",
-      "topic": "Agriculture",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/north-east-monsoon-has-failed-to-boost-reservoir-levels-so-far/article71773669.ece"
-    },
-    {
-      "point": "The research highlights the vulnerability of Andaman & Nicobar Islands' unique ecosystem to rising sea levels and coastal erosion.",
-      "whyInNews": "This news is timely given ongoing discussions about climate change adaptation strategies and India’s biodiversity conservation goals.",
+      "point": "AirAsia will impose a carbon levy on international flights starting January 15th, depending on route and seat type.",
+      "whyInNews": "This marks an industry-led initiative to address aviation’s contribution to climate change through a direct pricing mechanism.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece"
+      "url": "https://www.thehindu.com/news/international/airasia-to-impose-carbon-surcharge-on-international-fights/article71776394.ece"
     },
     {
-      "point": "Rohit Pawar stated he will not join the Sharad Pawar-led party, but all other options are open except joining the BJP.",
-      "whyInNews": "This reflects ongoing shifts in political allegiances and strategic considerations within Indian politics.",
-      "gs": "GS2",
-      "topic": "Polity",
+      "point": "The Mineral Exchange of India has received its first applicant, signaling early interest in the government’s strategy for mineral trading.",
+      "whyInNews": "This marks a crucial step in establishing a new regulatory framework and potentially reshaping India's approach to critical minerals.",
+      "gs": "GS3",
+      "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/ready-to-quit-as-mla-if-govt-accepts-14-demands-of-farmers-workers-youth-rohit-pawar/article71772155.ece"
+      "url": "https://www.thehindu.com/business/Economy/mineral-exchange-draws-first-applicant-centre-expects-more-before-december-17-deadline/article71773850.ece"
     }
   ],
   "history": [
@@ -130,12 +130,17 @@
     },
     {
       "year": 1982,
-      "point": "The China adopts its current constitution.",
+      "point": "China adopts its current constitution.",
       "gs": "GS1"
     },
     {
       "year": 1965,
       "point": "Launch of Gemini 7 with crew members Frank Borman and Jim Lovell. The Gemini 7 spacecraft was the passive target for the first crewed space rendezvous performed by the crew of Gemini 6A.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1964,
+      "point": "Free Speech Movement: Police arrest over 800 students at the University of California, Berkeley, following their takeover and sit-in at the administration building in protest of the UC Regents' decision to forbid...",
       "gs": "GS1"
     },
     {
@@ -159,18 +164,13 @@
       "gs": "GS1"
     },
     {
-      "year": 1865,
-      "point": "North Carolina ratifies 13th Amendment to the U.S. Constitution, followed two days later by Georgia, and U.S. slaves were legally free within two weeks.",
+      "year": 1867,
+      "point": "Former Minnesota farmer Oliver Hudson Kelley founds the Order of the Patrons of Husbandry (better known today as the Grange).",
       "gs": "GS1"
     },
     {
       "year": 1863,
       "point": "American Civil War: Confederate General James Longstreet lifts his unsuccessful siege of Knoxville, Tennessee after failing to capture the city.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1804,
-      "point": "The United States House of Representatives adopts articles of impeachment against Supreme Court Justice Samuel Chase.",
       "gs": "GS1"
     }
   ],
