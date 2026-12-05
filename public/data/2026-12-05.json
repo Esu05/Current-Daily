@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-05",
+  "currentAffairs": [
+    {
+      "point": "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on broader issues.",
+      "whyInNews": "It directly addresses a significant legislative process with implications for electoral boundaries and representation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece"
+    },
+    {
+      "point": "A militant attack targeting Canadian-owned mining operations in Balochistan raises concerns about regional instability and potential spillover effects on India's borders.",
+      "whyInNews": "The incident highlights the ongoing security challenges within Pakistan and its impact on neighboring countries, particularly concerning strategic resources.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece"
+    },
+    {
+      "point": "The Government intends to formulate an action plan focused on achieving nutrition security via robust food systems.",
+      "whyInNews": "This reflects a key priority for the government addressing both food availability and nutritional outcomes within the population.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/on-food-system-resilience-and-nutrition-security/article71778536.ece"
+    },
+    {
+      "point": "A fire broke out in a Chinese traffic tunnel, causing the deaths of 26 individuals.",
+      "whyInNews": "The incident highlights critical vulnerabilities within urban infrastructure and necessitates examination of safety regulations and emergency response capabilities.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece"
+    },
+    {
+      "point": "The Reserve Bank of India (RBI) has increased the repo rate to 6% per annum.",
+      "whyInNews": "This is the second consecutive hike aimed at controlling inflation and will influence borrowing costs for businesses and consumers.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
+    },
+    {
+      "point": "Greater attention to soil and root health can improve crop yields and resource utilization in Indian agriculture.",
+      "whyInNews": "The story focuses on a practical solution for enhancing agricultural output – a key concern given India’s population growth and food security challenges.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-next-productivity-revolution-starts-below-the-surface/article71778513.ece"
+    },
+    {
+      "point": "The UN Climate Change body is implementing reforms to ensure consistent progress across its summits.",
+      "whyInNews": "These reforms are intended to improve the effectiveness of future COP meetings and build upon previous agreements.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece"
+    },
+    {
+      "point": "Raj Thackeray received bail from a court following a protest related to candidate selection for train recruitment.",
+      "whyInNews": "The case highlights ongoing tensions surrounding the Maharashtra government's recruitment process and raises questions about potential law and order challenges.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/court-grants-bail-to-raj-thackeray-in-malegaon-case/article71778152.ece"
+    },
+    {
+      "point": "The RBI MPC announced a GDP growth projection of 7.9% for the current fiscal year, reflecting its assessment of the economy's resilience.",
+      "whyInNews": "This figure directly impacts macroeconomic policy and investment strategies.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
+    },
+    {
+      "point": "Farmer demand for DAP has increased due to recovery in wheat and mustard acreage.",
+      "whyInNews": "This reflects shifting crop patterns and potential implications for fertilizer consumption and government policy.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece"
+    },
+    {
+      "point": "A Bangka slow loris has been rediscovered in Indonesia after being presumed extinct for over two decades.",
+      "whyInNews": "This discovery underscores the ongoing challenges of biodiversity conservation and highlights potential new areas for research and protection.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/bangka-slow-loris-rediscovered-in-indonesia-green-humour-by-rohan-chakravarty/article71764307.ece"
+    },
+    {
+      "point": "The use of Census 2011 data in delimitation will determine the number of constituencies reserved for Scheduled Castes based on population proportions.",
+      "whyInNews": "Delimitation commissions are currently reviewing constituency boundaries and this news highlights a key factor – demographic representation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/will-delimitation-affect-representation-of-scheduled-communities/article71778174.ece"
+    },
+    {
+      "point": "The UNDP 2026 Human Development Report emphasizes the need for addressing inequality within India's human development progress.",
+      "whyInNews": "It frames the report’s core finding – that India needs to tackle inequalities alongside its broader developmental goals.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
+    },
+    {
+      "point": "Women's identities are being systematically erased by the Taliban regime in Balkh province, Afghanistan.",
+      "whyInNews": "This incident demonstrates a concerning trend of human rights violations and raises questions about institutional practices within the new government.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/growing-erasure-of-afghan-womens-identity-and-autonomy-under-taliban/article71777356.ece"
+    },
+    {
+      "point": "The RBI has increased its FY27 GDP growth projection to 7.5%, citing resilient private consumption and a recovery in capex.",
+      "whyInNews": "This reflects the central bank’s assessment of India's economic outlook, influencing investment decisions and policy debates.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 2013,
+      "point": "Militants attack a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.",
+      "gs": "GS1"
+    },
+    {
+      "year": 2005,
+      "point": "The Civil Partnership Act comes into effect in the United Kingdom, and the first civil partnership is registered there.",
+      "gs": "GS1"
+    },
+    {
+      "year": 2001,
+      "point": "Afghan leaders in Bonn come to an agreement on creating a governing authority in the aftermath of the overthrow of the Taliban regime a couple of weeks earlier during the US invasion of Afghanistan.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1994,
+      "point": "The Budapest Memorandum is signed at the OSCE conference in Budapest, Hungary.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1991,
+      "point": "Leonid Kravchuk is elected the first president of Ukraine.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1977,
+      "point": "Egypt breaks diplomatic relations with Syria, Libya, Algeria, Iraq and South Yemen in retaliation to preventing President Anwar el-Sadat from pursuing negotiations with Israel at the Tripoli confer.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1955,
+      "point": "The American Federation of Labor and the Congress of Industrial Organizations merge and form the AFL–CIO.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1943,
+      "point": "World War II: Allied air forces begin attacking Germany's secret weapons bases in Operation Crossbow.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1941,
+      "point": "World War II: In the Battle of Moscow, Georgy Zhukov launches a massive Soviet counter-attack against the German army.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1776,
+      "point": "Phi Beta Kappa, the oldest academic honor society in the U.S., holds its first meeting at the College of William & Mary.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The UNDP 2026 Human Development Report emphasizes the need for addressing inequality within India's human development progress.",
+    "The Reserve Bank of India (RBI) has increased the repo rate by 50 basis points to 6%.",
+    "Milma is revising its milk pouch sizes effective December 7th to align with current product offerings."
+  ]
+}
