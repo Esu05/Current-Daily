@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-07",
+  "currentAffairs": [
+    {
+      "point": "Budget 2027 will prioritize addressing the combined effects of low wage growth and rising inflation.",
+      "whyInNews": "This highlights key macroeconomic challenges facing India and potential policy responses.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/triple-threat-on-growth-and-a-trifecta-of-challenges/article71783810.ece"
+    },
+    {
+      "point": "An F-16 aircraft crashed in West Asia following what the US military described as ‘incorrect targeting’ by another U.S. plane.",
+      "whyInNews": "This incident raises concerns about operational safety and potential escalation within a sensitive geopolitical region.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece"
+    },
+    {
+      "point": "New graduates should prioritize saving and investing their first salaries for future financial security.",
+      "whyInNews": "It addresses a fundamental aspect of personal finance management at the beginning of one's career.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/got-first-salary-what-to-prioritise-financially/article71782973.ece"
+    },
+    {
+      "point": "Investors are recalibrating their bets away from Clean-Tech due to the rise of Artificial Intelligence.",
+      "whyInNews": "This reflects a broader shift in capital allocation influenced by technological advancements and signals potential challenges for India’s clean energy sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece"
+    },
+    {
+      "point": "Meghalaya is experimenting with payments to farmers to prevent tree felling and maintain soil quality.",
+      "whyInNews": "The initiative represents a potentially replicable model for addressing deforestation challenges within India’s agricultural landscape.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
+    },
+    {
+      "point": "India and Bangladesh are attempting to normalize ties following disagreements over the sharing of the Ganges River waters.",
+      "whyInNews": "The ongoing negotiations highlight a delicate geopolitical situation involving water resource management and bilateral relations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"
+    },
+    {
+      "point": "India has approximately 33.4 crore households with an LPG connection following the expansion of the PM-Ujjwala scheme.",
+      "whyInNews": "The news highlights the significant reach and current status of a major government initiative focused on household energy access.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece"
+    },
+    {
+      "point": "SpiceJet posted a ₹1,843-crore loss for FY26 due to funding and operational challenges flagged by auditors.",
+      "whyInNews": "The audit disclaimer indicates serious underlying issues within the airline that could have broader economic consequences.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece"
+    },
+    {
+      "point": "Over 27,000 native orchids were rescued from roadside trees in Kerala.",
+      "whyInNews": "The project demonstrates a successful strategy for conserving threatened plant species within an Indian context.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece"
+    },
+    {
+      "point": "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on broader issues.",
+      "whyInNews": "It directly addresses a significant legislative process with implications for electoral boundaries and representation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece"
+    },
+    {
+      "point": "Houthi rebels threatened to attack Faisaliah Tower in Riyadh and Aramco headquarters.",
+      "whyInNews": "This highlights heightened instability in the Middle East and potential for direct conflict involving India’s energy interests.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"
+    },
+    {
+      "point": "The RBI increased the repo rate by 50 basis points to 6% in an attempt to curb inflation.",
+      "whyInNews": "This decision will influence borrowing costs across sectors and is a key indicator of macroeconomic trends.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
+    },
+    {
+      "point": "Finance Minister Sitharaman held pre-budget consultations with ‘Yuva’, comprising of youth representatives from various sectors.",
+      "whyInNews": "This marks the first time this engagement model has been utilized, indicating a shift in government strategy towards incorporating diverse perspectives.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece"
+    },
+    {
+      "point": "The increasing concentrations of volatile organic compounds (VOCs) in the atmosphere are being influenced by ongoing climate change patterns.",
+      "whyInNews": "This reflects a novel scientific observation regarding the impact of global warming on air quality and atmospheric chemistry.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
+    },
+    {
+      "point": "Mahua Moitra raised concerns about the implications of disqualification proceedings on voting rights within Parliament.",
+      "whyInNews": "The statement reflects a debate surrounding due process and parliamentary procedure in cases involving alleged misconduct.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1995,
+      "point": "The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1982,
+      "point": "In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection in the United States.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1971,
+      "point": "The Battle of Sylhet is fought between the Pakistani military and the Indian Army.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1942,
+      "point": "World War II: British commandos conduct Operation Frankton, a raid on shipping in Bordeaux harbour.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1932,
+      "point": "German-born Swiss physicist Albert Einstein is granted an American visa.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1930,
+      "point": "W1XAV in Boston, Massachusetts telecasts video from the CBS radio orchestra program, The Fox Trappers. The telecast also includes the first television advertisement in the United States, for I.J. Fox Furriers, which...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1787,
+      "point": "Delaware becomes the first state to ratify the United States Constitution.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1837,
+      "point": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on its broader policies.",
+    "The RBI has increased the repo rate by 50 basis points to 6% per annum.",
+    "Philanthropic funds are being proposed to be directed towards agricultural initiatives under the CSR framework.",
+    "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on broader issues.",
+    "A militant attack targeting Canadian-owned mining operations in Balochistan raises concerns about regional instability and potential spillover effects on India's borders.",
+    "The Government intends to formulate an action plan focused on achieving nutrition security via robust food systems."
+  ]
+}
