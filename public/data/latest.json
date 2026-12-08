@@ -1,175 +1,185 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "currentAffairs": [
     {
-      "point": "Budget 2027 will prioritize addressing the combined effects of low wage growth and rising inflation.",
-      "whyInNews": "This highlights key macroeconomic challenges facing India and potential policy responses.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/triple-threat-on-growth-and-a-trifecta-of-challenges/article71783810.ece"
-    },
-    {
-      "point": "An F-16 aircraft crashed in West Asia following what the US military described as ‘incorrect targeting’ by another U.S. plane.",
-      "whyInNews": "This incident raises concerns about operational safety and potential escalation within a sensitive geopolitical region.",
+      "point": "The Pakistani government is being urged to address internal challenges within the Baloch region.",
+      "whyInNews": "This highlights a persistent destabilizing factor along India’s western border.",
       "gs": "GS3",
       "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece"
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/balochistan-insurgency-pakistan-10995809/"
     },
     {
-      "point": "New graduates should prioritize saving and investing their first salaries for future financial security.",
-      "whyInNews": "It addresses a fundamental aspect of personal finance management at the beginning of one's career.",
+      "point": "Residents of Ladakh voted against the administration’s policies in a district development council election.",
+      "whyInNews": "The outcome highlights concerns regarding unmet promises and demands for greater regional control within India.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/new-openings-on-the-ladakh-vote/article71787491.ece"
+    },
+    {
+      "point": "The Foreign Secretary briefed the Parliamentary Standing Committee on External Affairs regarding ongoing talks for Free Trade Agreements (FTAs) with the United States and Canada.",
+      "whyInNews": "These negotiations represent a key element of India’s broader trade policy strategy and its engagement with major global economic powers.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/got-first-salary-what-to-prioritise-financially/article71782973.ece"
+      "url": "https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece"
     },
     {
-      "point": "Investors are recalibrating their bets away from Clean-Tech due to the rise of Artificial Intelligence.",
-      "whyInNews": "This reflects a broader shift in capital allocation influenced by technological advancements and signals potential challenges for India’s clean energy sector.",
+      "point": "The Reserve Bank of India (RBI) has drafted rules allowing lenders to raise funds via general-purpose bonds.",
+      "whyInNews": "This reflects a growing gap between deposit levels and credit demand requiring innovative funding mechanisms.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/what-are-general-purpose-bonds-the-rbis-proposed-funding-route-for-banks-explained/article71790463.ece"
+    },
+    {
+      "point": "India's electric vehicle (EV) sales have surpassed 10% of total vehicle retail for the first time in November.",
+      "whyInNews": "This marks a key milestone in India’s transition towards sustainable transportation and highlights growing consumer demand.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece"
+      "url": "https://www.thehindubusinessline.com/economy/indias-ev-sales-cross-10-of-overall-vehicle-retail-for-first-time-in-november/article71790529.ece"
     },
     {
-      "point": "Meghalaya is experimenting with payments to farmers to prevent tree felling and maintain soil quality.",
-      "whyInNews": "The initiative represents a potentially replicable model for addressing deforestation challenges within India’s agricultural landscape.",
+      "point": "India has witnessed a significant increase in the number of retracted biological and health science publications.",
+      "whyInNews": "This highlights concerns about research integrity and potential misinformation within the healthcare sector.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece"
+    },
+    {
+      "point": "Africa failed to secure significant financial commitments for adaptation measures at COP31 due to stalled progress on phasing out fossil fuels.",
+      "whyInNews": "This reflects a key challenge in achieving global climate goals and India’s vulnerability as a developing nation reliant on adaptation funding.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop-31-flopped-what-can-ethiopia-the-next-host-do-to-muster-climate-money/article71786088.ece"
+    },
+    {
+      "point": "Asaduddin Owaisi questioned Akhilesh Yadav’s visit to Ayodhya, raising concerns about communal sensitivities during religious events.",
+      "whyInNews": "The query reflects ongoing tensions and differing perspectives regarding the handling of sensitive religious sites in India.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/asaduddin-owaisi-questions-akhilesh-yadav-ayodhya-ram-temple-visit-2027-up-poll-10996360/"
+    },
+    {
+      "point": "Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur are due to go to polls early next year.",
+      "whyInNews": "These state elections will likely influence the political landscape of India and potentially impact national policy priorities.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/key-bjp-meet-underway-to-strategise-for-upcoming-assembly-polls-in-five-states/article71790340.ece"
+    },
+    {
+      "point": "The Bombay High Court ruled that a son’s failure to maintain his father can lead to the cancellation of a gift deed.",
+      "whyInNews": "This decision clarifies legal responsibilities within Hindu law concerning property and inheritance disputes.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-law/bombay-hc-son-failure-to-maintain-father-cancellation-of-gift-deed-10996260/"
+    },
+    {
+      "point": "The Union Government has implemented a new administrative mandate for the union territory of Ladakh, establishing an Autonomous Hill Council with redefined powers.",
+      "whyInNews": "This development directly relates to India’s evolving federal structure and governance models within its diverse regions.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/in-ladakh-new-mandate-and-tough-road-ahead-10995799/"
+    },
+    {
+      "point": "Illicit alcohol production and sale led to multiple deaths in Odisha, exposing state negligence regarding regulatory oversight and consumer safety.",
+      "whyInNews": "The tragedy underscores the vulnerability of populations exposed to unregulated substances and demands attention to disaster management and public health policy.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/avoidable-tragedy-on-odishas-hooch-tragedy/article71787420.ece"
+    },
+    {
+      "point": "Workers in Bangladeshi garment factories have staged protests over suspension following wage disputes.",
+      "whyInNews": "The news highlights potential risks to global supply chains originating from Bangladesh.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-garment-workers-fired-or-suspended-after-wage-protests/article71790356.ece"
+    },
+    {
+      "point": "Agrograde has introduced an AI-powered defect detection system for fresh produce aiming to improve quality standards.",
+      "whyInNews": "The technology offers a standardized reporting mechanism crucial for transparent procurement and pricing in the agricultural sector.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/agrograde-introduces-ai-powered-defect-detection-system-for-fresh-produce/article71790368.ece"
+    },
+    {
+      "point": "The Meghalaya government is implementing a payment scheme incentivizing farmers to preserve trees, aiming to combat soil degradation and reduce further deforestation.",
+      "whyInNews": "This represents an experimental approach to forest conservation with potential implications for India’s national forestry policy.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
-    },
-    {
-      "point": "India and Bangladesh are attempting to normalize ties following disagreements over the sharing of the Ganges River waters.",
-      "whyInNews": "The ongoing negotiations highlight a delicate geopolitical situation involving water resource management and bilateral relations.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"
-    },
-    {
-      "point": "India has approximately 33.4 crore households with an LPG connection following the expansion of the PM-Ujjwala scheme.",
-      "whyInNews": "The news highlights the significant reach and current status of a major government initiative focused on household energy access.",
-      "gs": "GS2",
-      "topic": "Governance",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece"
-    },
-    {
-      "point": "SpiceJet posted a ₹1,843-crore loss for FY26 due to funding and operational challenges flagged by auditors.",
-      "whyInNews": "The audit disclaimer indicates serious underlying issues within the airline that could have broader economic consequences.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece"
-    },
-    {
-      "point": "Over 27,000 native orchids were rescued from roadside trees in Kerala.",
-      "whyInNews": "The project demonstrates a successful strategy for conserving threatened plant species within an Indian context.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece"
-    },
-    {
-      "point": "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on broader issues.",
-      "whyInNews": "It directly addresses a significant legislative process with implications for electoral boundaries and representation.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece"
-    },
-    {
-      "point": "Houthi rebels threatened to attack Faisaliah Tower in Riyadh and Aramco headquarters.",
-      "whyInNews": "This highlights heightened instability in the Middle East and potential for direct conflict involving India’s energy interests.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"
-    },
-    {
-      "point": "The RBI increased the repo rate by 50 basis points to 6% in an attempt to curb inflation.",
-      "whyInNews": "This decision will influence borrowing costs across sectors and is a key indicator of macroeconomic trends.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
-    },
-    {
-      "point": "Finance Minister Sitharaman held pre-budget consultations with ‘Yuva’, comprising of youth representatives from various sectors.",
-      "whyInNews": "This marks the first time this engagement model has been utilized, indicating a shift in government strategy towards incorporating diverse perspectives.",
-      "gs": "GS2",
-      "topic": "Governance",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece"
-    },
-    {
-      "point": "The increasing concentrations of volatile organic compounds (VOCs) in the atmosphere are being influenced by ongoing climate change patterns.",
-      "whyInNews": "This reflects a novel scientific observation regarding the impact of global warming on air quality and atmospheric chemistry.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
-    },
-    {
-      "point": "Mahua Moitra raised concerns about the implications of disqualification proceedings on voting rights within Parliament.",
-      "whyInNews": "The statement reflects a debate surrounding due process and parliamentary procedure in cases involving alleged misconduct.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece"
     }
   ],
   "history": [
     {
-      "year": 1995,
-      "point": "The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+      "year": 1991,
+      "point": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and establishing the Commonwealth of Independent States.",
       "gs": "GS1"
     },
     {
-      "year": 1982,
-      "point": "In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection in the United States.",
+      "year": 1987,
+      "point": "Cold War: The Intermediate-Range Nuclear Forces Treaty is signed by U.S. President Ronald Reagan and Soviet leader Mikhail Gorbachev in the White House.",
       "gs": "GS1"
     },
     {
-      "year": 1971,
-      "point": "The Battle of Sylhet is fought between the Pakistani military and the Indian Army.",
+      "year": 1941,
+      "point": "World War II: Japanese forces simultaneously invade Shanghai International Settlement, Malaya, Thailand, Hong Kong, the Philippines, and the Dutch East Indies. (See December 7 for the concurrent attack on Pearl Harbor...",
       "gs": "GS1"
     },
     {
-      "year": 1942,
-      "point": "World War II: British commandos conduct Operation Frankton, a raid on shipping in Bordeaux harbour.",
+      "year": 1912,
+      "point": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out.",
       "gs": "GS1"
     },
     {
-      "year": 1932,
-      "point": "German-born Swiss physicist Albert Einstein is granted an American visa.",
+      "year": 1907,
+      "point": "King Gustaf V of Sweden accedes to the Swedish throne.",
       "gs": "GS1"
     },
     {
-      "year": 1930,
-      "point": "W1XAV in Boston, Massachusetts telecasts video from the CBS radio orchestra program, The Fox Trappers. The telecast also includes the first television advertisement in the United States, for I.J. Fox Furriers, which...",
+      "year": 1854,
+      "point": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin.",
       "gs": "GS1"
     },
     {
-      "year": 1787,
-      "point": "Delaware becomes the first state to ratify the United States Constitution.",
+      "year": 1851,
+      "point": "Conservative Santiago-based government troops defeat rebels at the Battle of Loncomilla, signaling the end of the 1851 Chilean Revolution.",
       "gs": "GS1"
     },
     {
-      "year": 1837,
-      "point": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
+      "year": 1991,
+      "point": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1987,
+      "point": "Arab–Israeli conflict: An Israeli army tank transporter killed four Palestinian refugees and injured seven others during a traffic accident at the Erez Crossing on the Israel–Gaza Strip border, sparking the First...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1941,
+      "point": "The Holocaust: The Chełmno extermination camp in occupied Poland, the first such Nazi camp to kill Jews, began operations.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "Budget 2027 will prioritize addressing the combined effects of low wage growth and rising inflation.",
+    "An F-16 aircraft crashed in West Asia following what the US military described as ‘incorrect targeting’ by another U.S. plane.",
+    "New graduates should prioritize saving and investing their first salaries for future financial security.",
     "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on its broader policies.",
     "The RBI has increased the repo rate by 50 basis points to 6% per annum.",
-    "Philanthropic funds are being proposed to be directed towards agricultural initiatives under the CSR framework.",
-    "The Congress is cautioned against treating the Delimitation Bill vote as a referendum on broader issues.",
-    "A militant attack targeting Canadian-owned mining operations in Balochistan raises concerns about regional instability and potential spillover effects on India's borders.",
-    "The Government intends to formulate an action plan focused on achieving nutrition security via robust food systems."
+    "Philanthropic funds are being proposed to be directed towards agricultural initiatives under the CSR framework."
   ]
 }
