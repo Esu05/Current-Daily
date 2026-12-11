@@ -1,185 +1,175 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "currentAffairs": [
     {
-      "point": "The U.S. Federal Reserve announced a further interest rate increase to combat inflation.",
-      "whyInNews": "This decision directly impacts global financial markets and India’s trade relationships due to the US dollar's influence.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece"
-    },
-    {
-      "point": "NHAI plans to introduce Multi-Lane Free Flow (MLFF) technology across national highways to increase toll revenue by ₹15,000 crore.",
-      "whyInNews": "This initiative reflects a new approach to highway development and financing within the Indian infrastructure landscape.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/nhai-to-get-15k-crore-with-multi-lane-free-flow-tech-on-national-highways-gadkari/article71799282.ece"
-    },
-    {
-      "point": "Malaria's influence on population dynamics is relevant to understanding historical societal development and vulnerability.",
-      "whyInNews": "Recent research suggests a previously underestimated impact of malaria beyond simply causing illness.",
+      "point": "The Madras High Court’s interim order concerning the denial of permission for flag hoisting at Thiruppurankundram raises critical questions about secularism and religious freedom under Article 25 of the Constitution.",
+      "whyInNews": "This case highlights a direct conflict between state authority and fundamental rights, requiring analysis of judicial interpretations and constitutional safeguards.",
       "gs": "GS2",
-      "topic": "Social Justice",
+      "topic": "Polity",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece"
+      "url": "https://www.thehindu.com/opinion/editorial/symbol-of-syncretism-on-the-court-interim-order-and-thiruppurankundram/article71800012.ece"
     },
     {
-      "point": "The baya weaver bird is facing potential population decline due to habitat loss and other factors.",
-      "whyInNews": "It focuses on a specific, threatened species within India’s rich biodiversity, prompting discussion about conservation efforts.",
+      "point": "India and Azerbaijan are exploring ways to deepen their tourism collaboration.",
+      "whyInNews": "The envoy highlighted historical connections as a basis for this cooperation, indicating strategic intent.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-azerbaijan-explore-ways-to-deepen-tourism-cooperation/article71803686.ece"
+    },
+    {
+      "point": "The MPC is considering toning down rate hikes due to resilient growth prospects and high inflation outlook.",
+      "whyInNews": "This reflects the RBI’s evolving monetary policy stance and its potential impact on India's economic trajectory.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece"
+    },
+    {
+      "point": "NABARD and the AIIB have signed a $200 million loan agreement for investments in climate mitigation infrastructure within India.",
+      "whyInNews": "The deal highlights international collaboration on addressing climate change through targeted financial support.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/nabard-aiib-sign-200-million-loan-agreement-for-climate-mitigation/article71803831.ece"
+    },
+    {
+      "point": "The Baya Weaver population is reportedly declining due to habitat loss, highlighting the impact of development on avian species.",
+      "whyInNews": "Experts are investigating the causes and potential conservation strategies related to this iconic Indian bird.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/salim-alis-favourite-bird-why-baya-weavers-are-fascinating/article71776009.ece"
     },
     {
-      "point": "Telangana has reported new cases of the Nipah virus, raising concerns about a possible outbreak.",
-      "whyInNews": "The emergence of these cases necessitates immediate public health measures and surveillance efforts.",
+      "point": "A young macaque named Punch became internationally famous due to his comfort-seeking behaviour at a Tokyo zoo.",
+      "whyInNews": "The story highlights the growing trend of animals becoming internet sensations and raises questions about animal welfare in zoos.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+    },
+    {
+      "point": "Assam government's revised land revenue rates have caused distress among families already struggling with inflation.",
+      "whyInNews": "The accusations of mafia payments highlight concerns about corruption and the effectiveness of state administration.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/assam/in-assam-alleged-mafia-payments-hiked-land-revenue-rates-hurt-families-already-facing-high-inflation/article71800437.ece"
+    },
+    {
+      "point": "CIAL Cargo facilitated the temporary import of supercars via a special freighter charter operated by National Airlines from Abu Dhabi International Airport.",
+      "whyInNews": "The news details a specific trade operation involving high-value goods and international logistics partners.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/cial-cargo-facilitates-temporary-import-of-supercars-via-freighter-operations/article71803659.ece"
+    },
+    {
+      "point": "Newly created hill councils in Ladakh have been granted limited powers, raising questions about their autonomy compared to previous arrangements.",
+      "whyInNews": "The article highlights a key concern regarding the devolution of power and potential limitations on local governance within the Union Territory.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/what-fuels-fears-of-curtailed-powers-for-newly-created-ladakh-hill-councils-explained/article71803789.ece"
+    },
+    {
+      "point": "India and Bangladesh must address unresolved issues related to the Ganga Water Treaty to normalize ties.",
+      "whyInNews": "The treaty is a key agreement impacting water sharing between two nations with significant downstream populations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"
+    },
+    {
+      "point": "India's Free Trade Agreements (FTAs) are opening up new markets for its exports.",
+      "whyInNews": "The news highlights the potential impact of trade agreements on India’s economic growth and industrial competitiveness.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/op-ed/industry-must-capitalise-on-the-fta-momentum/article71801048.ece"
+    },
+    {
+      "point": "Trekker interest is being driven by the unique appeal of Perumalmudi and Melmudi peaks during Purattasi month.",
+      "whyInNews": "The article highlights a specific tourism trend within Tamil Nadu, demonstrating local cultural practices and their impact on regional economies.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/life-and-style/travel/trek-to-perumalmudi-what-draws-people-to-this-peak/article71532111.ece"
+    },
+    {
+      "point": "The Yogi Adityanath government launched 'Mukhyamantri Karmasheel Atmanirbhar Mahila Yojana' (CM-Kamal), a scheme providing interest-free loans to three crore women voters in Uttar Pradesh.",
+      "whyInNews": "Ahead of the upcoming state elections, this initiative is being framed as a key development strategy aimed at garnering support from female constituents.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/20000-interest-free-loans-yogis-gift-to-three-crore-women-voters-ahead-of-uttar-pradesh-polls/article71803865.ece"
+    },
+    {
+      "point": "New cases of Nipah virus have been detected in Telangana, raising concerns about a possible epidemic.",
+      "whyInNews": "The outbreak represents a significant public health event requiring government response and monitoring.",
       "gs": "GS3",
       "topic": "Disaster",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece"
     },
     {
-      "point": "The US Federal Reserve increased the target range for interest rates to 4.00-4.25%.",
-      "whyInNews": "This action reflects ongoing inflationary pressures within the United States and signals a potential shift in monetary policy.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece"
-    },
-    {
-      "point": "India's exports to FTA partners increased by 22% during the July-September quarter reaching $42.2 billion.",
-      "whyInNews": "The report’s recommendation for customs duty rationalisation and rules of origin strengthening indicates a strategic focus on boosting India’s chemical industry competitiveness within global trade agreements.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/indias-exports-to-fta-partners-rise-22-to-422-billion-in-july-september-quarter-niti-aayog/article71799304.ece"
-    },
-    {
-      "point": "Speculation surrounds the Sharad Pawar-led NCP potentially joining the BJP-led NDA following support for constitutional amendments.",
-      "whyInNews": "This reflects a shifting dynamic within Indian politics and potential geopolitical ramifications.",
+      "point": "Liran Avisar Ben Horin is slated to become Israel’s first female finance minister.",
+      "whyInNews": "This reflects a notable change in Israeli government composition and potentially signals shifts in economic policy.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-questions-jayant-patils-with-opposition-claim-asks-why-he-attended-dinner-diplomacy/article71799280.ece"
-    },
-    {
-      "point": "Researchers MIT proposed the ‘bathtub’ analogy to illustrate that inaction on emissions will have equivalent consequences to immediate action.",
-      "whyInNews": "This metaphor is a frequently cited explanation for why addressing climate change requires urgent and sustained efforts.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/seeing-cop31-through-a-metaphor/article71795262.ece"
-    },
-    {
-      "point": "Reliance Consumer Products and 13 other companies signed an MoU to invest over ₹6,600 crore in Bihar.",
-      "whyInNews": "The investment is a notable addition to Bihar’s industrial development initiatives.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/reliance-consumer-products-13-others-sign-mou-with-bihar-to-invest-over-6600-crore/article71796837.ece"
-    },
-    {
-      "point": "The Hindu highlights Nepal’s successful snow leopard conservation efforts as a model for similar initiatives in India's Himalayan regions.",
-      "whyInNews": "Nepal’s experience provides actionable insights into effective wildlife protection strategies within ecologically sensitive zones.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/science-newsletter-what-india-can-learn-from-nepal-about-snow-leopard-conservation/article71790694.ece"
-    },
-    {
-      "point": "Trekker interest in the peaks of Perumalmudi and Melmudi is driven by seasonal factors and local traditions within Tamil Nadu.",
-      "whyInNews": "The story highlights a specific regional tourism trend and provides context for understanding recreational activities and cultural significance.",
-      "gs": "GS1",
-      "topic": "Geography",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/life-and-style/travel/trek-to-perumalmudi-what-draws-people-to-this-peak/article71532111.ece"
-    },
-    {
-      "point": "The South Korean Parliament has impeached its Chief Justice, marking the first time this has occurred in the nation’s modern history.",
-      "whyInNews": "This event highlights a critical juncture in South Korea's legal and political system.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece"
-    },
-    {
-      "point": "The RBI is considering durable liquidity tools to manage its surplus funds.",
-      "whyInNews": "This reflects ongoing concerns about managing the impact of government spending on India’s financial system.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece"
-    },
-    {
-      "point": "The Railways are extending the piped natural gas (PNG) network to an additional 1.5 lakh homes under Phase 1 of the PNG Drive 3.0 scheme.",
-      "whyInNews": "This reflects government policy on energy access and diversification, a key area for economic development.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/railways-to-extend-png-to-15-lakh-homes-in-first-phase-200-crore-earmarked-for-rollout/article71799276.ece"
+      "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece"
     }
   ],
   "history": [
     {
-      "year": 1996,
-      "point": "The new Constitution of South Africa is promulgated by Nelson Mandela.",
+      "year": 2008,
+      "point": "Bernie Madoff is arrested and charged with securities fraud in a $50 billion Ponzi scheme.",
       "gs": "GS1"
     },
     {
-      "year": 1993,
-      "point": "The last shift leaves Wearmouth Colliery in Sunderland. The closure of the 156-year-old pit marks the end of the old County Durham coalfield, which had been in operation since the Middle Ages.",
+      "year": 2001,
+      "point": "China joins the World Trade Organization (WTO).",
       "gs": "GS1"
     },
     {
-      "year": 1991,
-      "point": "Nursultan Nazarbayev is sworn in as the 1st President of Kazakhstan.",
+      "year": 1997,
+      "point": "The Kyoto Protocol, an agreement committing countries to reduce greenhouse gas emissions, opens for signature.",
       "gs": "GS1"
     },
     {
-      "year": 1991,
-      "point": "The Kazakh Soviet Socialist Republic is renamed into the Republic of Kazakhstan.",
+      "year": 1958,
+      "point": "French Upper Volta and French Dahomey gain self-government from France, becoming the Republic of Upper Volta (now Burkina Faso) and the Republic of Dahomey (now Benin), respectively, and joining the French Community.",
       "gs": "GS1"
     },
     {
-      "year": 1989,
-      "point": "Mongolian Revolution: At the country's first open pro-democracy public demonstration, Tsakhiagiin Elbegdorj announces the establishment of the Mongolian Democratic Union.",
+      "year": 1948,
+      "point": "Arab–Israeli War: The United Nations passes General Assembly Resolution 194, creating a Conciliation Commission to mediate the conflict.",
       "gs": "GS1"
     },
     {
-      "year": 1984,
-      "point": "United Nations General Assembly recognizes the Convention against Torture.",
+      "year": 1936,
+      "point": "Abdication Crisis: Edward VIII's abdication as King of the United Kingdom and the British Dominions beyond the Seas, and Emperor of India, becomes effective.",
       "gs": "GS1"
     },
     {
-      "year": 1979,
-      "point": "Kaohsiung Incident: Taiwanese pro-democracy demonstrations are suppressed by the KMT dictatorship, and organizers are arrested.",
+      "year": 1925,
+      "point": "Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.",
       "gs": "GS1"
     },
     {
-      "year": 1978,
-      "point": "Arab–Israeli conflict: Prime Minister of Israel Menachem Begin and President of Egypt Anwar Sadat are jointly awarded the Nobel Peace Prize.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1968,
-      "point": "Japan's biggest heist, the still-unsolved \"300 million yen robbery\", is carried out in Tokyo.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1949,
-      "point": "Chinese Civil War: The People's Liberation Army begins its siege of Chengdu, the last Kuomintang-held city in mainland China, forcing President of the Republic of China Chiang Kai-shek and his government to retreat to...",
+      "year": 1815,
+      "point": "The U.S. Senate creates a select committee on finance and a uniform national currency, predecessor of the United States Senate Committee on Finance.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "The U.S. Federal Reserve announced a further interest rate increase to combat inflation.",
+    "NHAI plans to introduce Multi-Lane Free Flow (MLFF) technology across national highways to increase toll revenue by ₹15,000 crore.",
+    "Malaria's influence on population dynamics is relevant to understanding historical societal development and vulnerability.",
     "A tiger (T37) was found in Vandalur Safari Park, indicating the ongoing challenges of human-wildlife conflict and the need for robust conservation strategies.",
     "The Union Cabinet is likely to discuss the passage of Sagarmala 2.0, which involves an investment of approximately ₹9,000 crore.",
-    "India has installed over 5.52 lakh solar power installations under the PM Surya Ghar ULA scheme.",
-    "The Pakistani government is being urged to address internal challenges within the Baloch region.",
-    "Residents of Ladakh voted against the administration’s policies in a district development council election.",
-    "The Foreign Secretary briefed the Parliamentary Standing Committee on External Affairs regarding ongoing talks for Free Trade Agreements (FTAs) with the United States and Canada."
+    "India has installed over 5.52 lakh solar power installations under the PM Surya Ghar ULA scheme."
   ]
 }
