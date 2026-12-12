@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-12",
+  "currentAffairs": [
+    {
+      "point": "The attack highlights ongoing terrorism threats originating from Pakistan targeting vulnerable regions within India.",
+      "whyInNews": "Pakistan's failure to address public resentment in Balochistan directly impacts regional security dynamics and requires careful monitoring by India.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece"
+    },
+    {
+      "point": "Prime Minister's Defence Adviser reported positive progress in talks with the Kuki-Chin National Front regarding the release of three hostages.",
+      "whyInNews": "This represents a developing situation within India’s Northeast involving an insurgent group and highlights potential security challenges.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece"
+    },
+    {
+      "point": "India-Australia trade has surged significantly.",
+      "whyInNews": "The story emphasizes the growing trend of resilient supply chains and strategic alliances between economies – a key theme in current economic discussions.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece"
+    },
+    {
+      "point": "The US Federal Reserve is adopting a hawkish monetary policy despite signs of weakness in the labor market.",
+      "whyInNews": "This decision raises concerns about potential global economic uncertainty and its impact on emerging markets like India.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece"
+    },
+    {
+      "point": "The United Kingdom continues to assert its sovereignty over the Falkland Islands, raising complex geopolitical issues for India.",
+      "whyInNews": "This highlights a persistent territorial dispute with significant implications for international relations and potential diplomatic challenges.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/who-gets-to-claim-the-falklands-green-humour-by-rohan-chakravarty/article71790588.ece"
+    },
+    {
+      "point": "PM Modi initiated discussions on establishing a new trade agreement with Canada during his current visit.",
+      "whyInNews": "The focus on a trade deal highlights India’s efforts to diversify its economic partnerships and boost international commerce.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
+    },
+    {
+      "point": "Sindarov's victory highlights Uzbekistan’s growing prominence in the international chess community.",
+      "whyInNews": "This signifies a strategic development for Uzbekistan as it seeks to increase its influence on the global stage.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece"
+    },
+    {
+      "point": "Rising inflation is affecting household budgets and business operations across various industries in Bihar.",
+      "whyInNews": "The story illustrates the lived experience of inflationary pressures within a significant Indian state.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece"
+    },
+    {
+      "point": "India's share in Canada’s imports is currently minimal, but the Comprehensive Economic Partnership Agreement (CEPA) could unlock export potential for Indian businesses.",
+      "whyInNews": "The announcement of CEPA negotiations concludes marks a significant step towards strengthening economic ties between India and Canada.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/indias-share-in-canadas-564-billion-imports-just-1-cepa-could-unlock-export-potential-ficci/article71807111.ece"
+    },
+    {
+      "point": "The WWF is spotlighting the Pallas’ cat, one of nineteen lesser-known Himalayan species.",
+      "whyInNews": "This initiative aims to raise awareness about biodiversity conservation in the Himalayas.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
+    },
+    {
+      "point": "The MPC is considering adjusting its monetary policy stance due to evolving inflation and growth forecasts.",
+      "whyInNews": "This reflects the RBI's crucial role in managing India’s economy and influencing macroeconomic trends.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece"
+    },
+    {
+      "point": "India and Canada have signed a new pact facilitating greater movement of students and workers between the two nations.",
+      "whyInNews": "The agreement reflects ongoing efforts to strengthen bilateral ties and address global workforce challenges.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-canada-sign-student-worker-mobility-pact/article71807107.ece"
+    },
+    {
+      "point": "Researchers estimate that India could experience approximately 55,000 additional heat-related deaths between October and March if the current El Niño trend continues.",
+      "whyInNews": "This highlights a specific climate event with significant human health consequences and underscores the urgency of preparedness measures.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/op-ed/the-hindus-parley-podcast-is-india-ready-for-a-super-el-nino/article71801244.ece"
+    },
+    {
+      "point": "The Madras High Court’s interim order permitted the usual spot for flag hoisting at Thiruppurankundram, highlighting concerns about restrictions on religious practices.",
+      "whyInNews": "This case directly addresses a fundamental right and raises questions regarding state interference in religious observances.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/symbol-of-syncretism-on-the-court-interim-order-and-thiruppurankundram/article71800012.ece"
+    },
+    {
+      "point": "Saudi-led coalition intercepted two Houthi missiles and drones targeting Riyadh.",
+      "whyInNews": "This highlights the continued conflict in Yemen and potential spillover effects impacting India’s strategic partnerships.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-at-riyadh/article71807154.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 2001,
+      "point": "Prime Minister of Vietnam Phan Văn Khải announces the decision on upgrading the Phong Nha–Kẻ Bàng nature reserve to a national park, providing information on projects for the conservation and development of the park and...",
+      "gs": "GS1"
+    },
+    {
+      "year": 2000,
+      "point": "The United States Supreme Court releases its decision in Bush v. Gore.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1979,
+      "point": "Coup d'état of December Twelfth occurs in South Korea.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1963,
+      "point": "Kenya declares independence from Great Britain.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1956,
+      "point": "United Nations Security Council Resolution 121 relating to acceptance of Japan to the United Nations is adopted.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1946,
+      "point": "United Nations Security Council Resolution 13 relating to acceptance of Siam (now Thailand) to the United Nations is adopted.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1941,
+      "point": "World War II: Fifty-four Japanese A6M Zero fighters raid Batangas Field, Philippines. Jesús Villamor and four Filipino fighter pilots fend them off; César Basa is killed.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1941,
+      "point": "The Holocaust: Adolf Hitler declares the imminent extermination of the Jews at a meeting in the Reich Chancellery.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1939,
+      "point": "Winter War: The Battle of Tolvajärvi, also known as the first major Finnish victory in the Winter War, begins.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1935,
+      "point": "The Lebensborn Project, a Nazi reproduction program, is founded by Heinrich Himmler.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The Madras High Court’s interim order concerning the denial of permission for flag hoisting at Thiruppurankundram raises critical questions about secularism and religious freedom under Article 25 of the Constitution.",
+    "India and Azerbaijan are exploring ways to deepen their tourism collaboration.",
+    "The MPC is considering toning down rate hikes due to resilient growth prospects and high inflation outlook.",
+    "The U.S. Federal Reserve announced a further interest rate increase to combat inflation.",
+    "NHAI plans to introduce Multi-Lane Free Flow (MLFF) technology across national highways to increase toll revenue by ₹15,000 crore.",
+    "Malaria's influence on population dynamics is relevant to understanding historical societal development and vulnerability."
+  ]
+}
