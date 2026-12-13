@@ -1,185 +1,185 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "currentAffairs": [
     {
-      "point": "The attack highlights ongoing terrorism threats originating from Pakistan targeting vulnerable regions within India.",
-      "whyInNews": "Pakistan's failure to address public resentment in Balochistan directly impacts regional security dynamics and requires careful monitoring by India.",
+      "point": "Twenty-five years after the 2001 attack, investigations are re-examining the lapses that allowed terrorists to breach security at Parliament House.",
+      "whyInNews": "This highlights ongoing concerns about national security apparatus vulnerabilities and accountability.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/25-years-parliament-attack-timeline-pakistan-11003824/"
+    },
+    {
+      "point": "The attack highlights ongoing terrorist activities within Pakistan targeting the Baloch population.",
+      "whyInNews": "Pakistan’s failure to address public discontent in Balochistan represents a significant security risk and potential spillover effect.",
       "gs": "GS3",
       "topic": "Security",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece"
     },
     {
-      "point": "Prime Minister's Defence Adviser reported positive progress in talks with the Kuki-Chin National Front regarding the release of three hostages.",
-      "whyInNews": "This represents a developing situation within India’s Northeast involving an insurgent group and highlights potential security challenges.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece"
-    },
-    {
-      "point": "India-Australia trade has surged significantly.",
-      "whyInNews": "The story emphasizes the growing trend of resilient supply chains and strategic alliances between economies – a key theme in current economic discussions.",
+      "point": "India's crude oil import value has decreased by 41% due to reduced purchases from Russia amid broader contraction of Russian fossil fuel exports.",
+      "whyInNews": "This reflects a key economic indicator and highlights the impact of sanctions and geopolitical events on India’s energy security.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece"
+      "url": "https://www.thehindu.com/business/Economy/russian-crude-imports-plunge-41-in-value-jamnagars-fuel-exports-to-europe-hit-post-ban-high/article71810038.ece"
     },
     {
-      "point": "The US Federal Reserve is adopting a hawkish monetary policy despite signs of weakness in the labor market.",
-      "whyInNews": "This decision raises concerns about potential global economic uncertainty and its impact on emerging markets like India.",
+      "point": "Sigma Advanced Systems is transferring work from the UK to India to improve operational efficiencies and increase profit margins.",
+      "whyInNews": "This reflects a growing trend of companies optimizing supply chains and leveraging lower labor costs in India for defence-related projects.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece"
+      "url": "https://www.thehindubusinessline.com/economy/logistics/sigma-advanced-systems-eyes-higher-margins-through-transfer-of-work-from-uk-to-india/article71810348.ece"
     },
     {
       "point": "The United Kingdom continues to assert its sovereignty over the Falkland Islands, raising complex geopolitical issues for India.",
-      "whyInNews": "This highlights a persistent territorial dispute with significant implications for international relations and potential diplomatic challenges.",
+      "whyInNews": "This highlights ongoing territorial disputes and their potential impact on international relations.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/who-gets-to-claim-the-falklands-green-humour-by-rohan-chakravarty/article71790588.ece"
     },
     {
-      "point": "PM Modi initiated discussions on establishing a new trade agreement with Canada during his current visit.",
-      "whyInNews": "The focus on a trade deal highlights India’s efforts to diversify its economic partnerships and boost international commerce.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
-    },
-    {
-      "point": "Sindarov's victory highlights Uzbekistan’s growing prominence in the international chess community.",
-      "whyInNews": "This signifies a strategic development for Uzbekistan as it seeks to increase its influence on the global stage.",
+      "point": "The Cabinet Secretary has issued guidelines to bureaucrats on optimizing their work routines.",
+      "whyInNews": "This highlights operational practices within the government and could be analyzed in relation to policy implementation.",
       "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece"
+      "topic": "Governance",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/cabinet-secretary-somanathan-time-management-bureaucrats-phones-breaking-news-11003748/"
     },
     {
-      "point": "Rising inflation is affecting household budgets and business operations across various industries in Bihar.",
-      "whyInNews": "The story illustrates the lived experience of inflationary pressures within a significant Indian state.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece"
-    },
-    {
-      "point": "India's share in Canada’s imports is currently minimal, but the Comprehensive Economic Partnership Agreement (CEPA) could unlock export potential for Indian businesses.",
-      "whyInNews": "The announcement of CEPA negotiations concludes marks a significant step towards strengthening economic ties between India and Canada.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/indias-share-in-canadas-564-billion-imports-just-1-cepa-could-unlock-export-potential-ficci/article71807111.ece"
-    },
-    {
-      "point": "The WWF is spotlighting the Pallas’ cat, one of nineteen lesser-known Himalayan species.",
-      "whyInNews": "This initiative aims to raise awareness about biodiversity conservation in the Himalayas.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
-    },
-    {
-      "point": "The MPC is considering adjusting its monetary policy stance due to evolving inflation and growth forecasts.",
-      "whyInNews": "This reflects the RBI's crucial role in managing India’s economy and influencing macroeconomic trends.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece"
-    },
-    {
-      "point": "India and Canada have signed a new pact facilitating greater movement of students and workers between the two nations.",
-      "whyInNews": "The agreement reflects ongoing efforts to strengthen bilateral ties and address global workforce challenges.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/india-canada-sign-student-worker-mobility-pact/article71807107.ece"
-    },
-    {
-      "point": "Researchers estimate that India could experience approximately 55,000 additional heat-related deaths between October and March if the current El Niño trend continues.",
-      "whyInNews": "This highlights a specific climate event with significant human health consequences and underscores the urgency of preparedness measures.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/op-ed/the-hindus-parley-podcast-is-india-ready-for-a-super-el-nino/article71801244.ece"
-    },
-    {
-      "point": "The Madras High Court’s interim order permitted the usual spot for flag hoisting at Thiruppurankundram, highlighting concerns about restrictions on religious practices.",
-      "whyInNews": "This case directly addresses a fundamental right and raises questions regarding state interference in religious observances.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/symbol-of-syncretism-on-the-court-interim-order-and-thiruppurankundram/article71800012.ece"
-    },
-    {
-      "point": "Saudi-led coalition intercepted two Houthi missiles and drones targeting Riyadh.",
-      "whyInNews": "This highlights the continued conflict in Yemen and potential spillover effects impacting India’s strategic partnerships.",
+      "point": "Congress candidate alleges AAP facilitated narcotics proliferation within India.",
+      "whyInNews": "The claim highlights potential corruption and challenges to state authority, a recurring theme in Indian politics.",
       "gs": "GS3",
       "topic": "Security",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-at-riyadh/article71807154.ece"
+      "url": "https://www.thehindu.com/news/national/congress-will-make-aid-to-women-a-right-aap-allowed-narcotics-to-proliferate-pargat-singh/article71810106.ece"
+    },
+    {
+      "point": "India has signed a new trade agreement with Canada that includes tariff reductions and agricultural concessions.",
+      "whyInNews": "This signifies India's ongoing efforts to diversify its trading partnerships and address specific sector needs.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/"
+    },
+    {
+      "point": "President Donald Trump has been personally involved in plans to redesign the East Potomac Park Golf Links into a professional golf site.",
+      "whyInNews": "This reflects ongoing efforts by the former President to influence urban development and maintain control over assets.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece"
+    },
+    {
+      "point": "Routine healthcare remains unaffordable for many households due to high consultation costs, investigations, and medicines.",
+      "whyInNews": "This reflects ongoing challenges in ensuring equitable access to essential health services across India’s socio-economic spectrum.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/hospitalisation-cover-expands-but-routine-healthcare-remains-unaffordable-for-many/article71807804.ece"
+    },
+    {
+      "point": "Chief ministers of several Indian states are attending the World Economic Forum meet in Davos to discuss India's role in global economy.",
+      "whyInNews": "This highlights India’s engagement with international economic forums and its policy priorities.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/from-cms-to-ceos-india-set-for-big-splash-at-wef-meet-in-davos/article71810309.ece"
+    },
+    {
+      "point": "Approximately 1000 people were stranded due to road blockages caused by heavy snowfall in the Zoji La pass.",
+      "whyInNews": "The event underscores India’s logistical challenges and emergency response capabilities during extreme weather conditions.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/zoji-la-1000-people-stranded-rescue-jammu-and-kashmir-police-11003721/"
+    },
+    {
+      "point": "The Gujarat High Court ruled that a Muslim widow is not automatically the legal guardian of her minor child’s property.",
+      "whyInNews": "This decision clarifies inheritance laws within Hindu and Muslim communities regarding guardianship rights in India.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-law/mother-guardian-minor-property-muslim-personal-law-gujarat-hc-11003133/"
+    },
+    {
+      "point": "The Congress party is adopting a ‘with-us-against-us’ strategy to distance itself from the ruling coalition.",
+      "whyInNews": "This reflects evolving political alliances and power dynamics within India's governing structure.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/congress-rahul-gandhi-india-bloc-allies-11002091/"
+    },
+    {
+      "point": "The January 10th expiry date marks the end of a previously established trade truce between the United States and China.",
+      "whyInNews": "This event signals a potential escalation in trade tensions and could impact global supply chains.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations/article71810099.ece"
     }
   ],
   "history": [
     {
+      "year": 2003,
+      "point": "Iraq War: Operation Red Dawn: Former Iraqi President Saddam Hussein is captured near his home town of Tikrit.",
+      "gs": "GS1"
+    },
+    {
       "year": 2001,
-      "point": "Prime Minister of Vietnam Phan Văn Khải announces the decision on upgrading the Phong Nha–Kẻ Bàng nature reserve to a national park, providing information on projects for the conservation and development of the park and...",
+      "point": "Indian Parliament attack: Sansad Bhavan, the building housing the Indian Parliament, is attacked by five Jaish-e-Mohammed terrorists. Twelve people are killed, including the terrorists.",
       "gs": "GS1"
     },
     {
-      "year": 2000,
-      "point": "The United States Supreme Court releases its decision in Bush v. Gore.",
+      "year": 1981,
+      "point": "General Wojciech Jaruzelski declares martial law in Poland, largely due to the actions by Solidarity.",
       "gs": "GS1"
     },
     {
-      "year": 1979,
-      "point": "Coup d'état of December Twelfth occurs in South Korea.",
+      "year": 1974,
+      "point": "In the Vietnam War, the North Vietnamese forces launch their 1975 Spring Offensive (to 30 April 1975), which results in the final capitulation of South Vietnam.",
       "gs": "GS1"
     },
     {
-      "year": 1963,
-      "point": "Kenya declares independence from Great Britain.",
+      "year": 1967,
+      "point": "Constantine II of Greece attempts an unsuccessful counter-coup against the Regime of the Colonels.",
       "gs": "GS1"
     },
     {
-      "year": 1956,
-      "point": "United Nations Security Council Resolution 121 relating to acceptance of Japan to the United Nations is adopted.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1946,
-      "point": "United Nations Security Council Resolution 13 relating to acceptance of Siam (now Thailand) to the United Nations is adopted.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1941,
-      "point": "World War II: Fifty-four Japanese A6M Zero fighters raid Batangas Field, Philippines. Jesús Villamor and four Filipino fighter pilots fend them off; César Basa is killed.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1941,
-      "point": "The Holocaust: Adolf Hitler declares the imminent extermination of the Jews at a meeting in the Reich Chancellery.",
+      "year": 1959,
+      "point": "Archbishop Makarios III becomes the first President of Cyprus.",
       "gs": "GS1"
     },
     {
       "year": 1939,
-      "point": "Winter War: The Battle of Tolvajärvi, also known as the first major Finnish victory in the Winter War, begins.",
+      "point": "The Battle of the River Plate is fought off the coast of Uruguay; the first naval battle of World War II. The Kriegsmarine's Deutschland-class cruiser (pocket battleship) Admiral Graf Spee engages with three Royal Navy...",
       "gs": "GS1"
     },
     {
-      "year": 1935,
-      "point": "The Lebensborn Project, a Nazi reproduction program, is founded by Heinrich Himmler.",
+      "year": 1901,
+      "point": "2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflowed to and display; the year 2038 problem.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1991,
+      "point": "Croatian War of Independence: The Croatian Army retreated after the failure of Operation Whirlwind, destroying their tanks to avoid their capture.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1643,
+      "point": "First English Civil War: Roundhead forces under Sir William Waller led a successful surprise attack in Hampshire on a winter garrison of Cavalier infantry and cavalry.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "The attack highlights ongoing terrorism threats originating from Pakistan targeting vulnerable regions within India.",
+    "Prime Minister's Defence Adviser reported positive progress in talks with the Kuki-Chin National Front regarding the release of three hostages.",
+    "India-Australia trade has surged significantly.",
     "The Madras High Court’s interim order concerning the denial of permission for flag hoisting at Thiruppurankundram raises critical questions about secularism and religious freedom under Article 25 of the Constitution.",
     "India and Azerbaijan are exploring ways to deepen their tourism collaboration.",
-    "The MPC is considering toning down rate hikes due to resilient growth prospects and high inflation outlook.",
-    "The U.S. Federal Reserve announced a further interest rate increase to combat inflation.",
-    "NHAI plans to introduce Multi-Lane Free Flow (MLFF) technology across national highways to increase toll revenue by ₹15,000 crore.",
-    "Malaria's influence on population dynamics is relevant to understanding historical societal development and vulnerability."
+    "The MPC is considering toning down rate hikes due to resilient growth prospects and high inflation outlook."
   ]
 }
