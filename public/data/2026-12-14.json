@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-14",
+  "currentAffairs": [
+    {
+      "point": "Officers are prohibited from using their discretion or personal bias when executing laws.",
+      "whyInNews": "The story emphasizes the importance of rule-of-law and accountability within government structures.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/allahabad-high-court-satyam-verma-nsa-detention-11004346/"
+    },
+    {
+      "point": "Subsidising supply without ensuring demand could stress Sagarmala 2.0.",
+      "whyInNews": "The summary directly addresses a key concern regarding the efficiency and potential pitfalls of a major government initiative.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/ports-in-a-storm-on-sagarmala-20/article71810950.ece"
+    },
+    {
+      "point": "India's Wholesale Price Index (WPI) inflation eased to 11.92% in November.",
+      "whyInNews": "This reflects ongoing inflationary pressures within the Indian economy and is a key indicator for policymakers.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/wpi-inflation-eases-to-1192-in-november/article71813090.ece"
+    },
+    {
+      "point": "Tea prices experienced a subdued drop due to elevated arrival volumes at the Coonoor tea auction platform.",
+      "whyInNews": "This reflects market dynamics and supply-demand pressures within India’s key agricultural commodity sector.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/subdued-demand-hit-tea-prices-in-coonoor-auctions/article71813504.ece"
+    },
+    {
+      "point": "Scientists are arguing that keeping GFD-22 in a dank enclosure is cruel and offers no conservation value.",
+      "whyInNews": "This case raises fundamental questions about the purpose of rescue facilities for large carnivores.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece"
+    },
+    {
+      "point": "The government has implemented new rules mandating SIM card linkage to WhatsApp, raising concerns about data privacy and freedom of expression.",
+      "whyInNews": "This directly impacts digital rights and is a key policy change being debated within the context of national security and citizen liberties.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-sim-binding-govt-u-turn-logout-rules-2027-11004900/"
+    },
+    {
+      "point": "India is pursuing a new trade deal with Canada following the conclusion of previous agreements.",
+      "whyInNews": "The headline frames this as an opportunity to strengthen India’s domestic economic policies and competitiveness.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/india-canada-free-trade-deal-11004341/"
+    },
+    {
+      "point": "The Delimitation Commission is reviewing the revised list of assembly segments for upcoming elections.",
+      "whyInNews": "Concerns are being raised about the commission’s approach and potential legal challenges to its decisions.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/new-road-map-on-delimitation-assent/article71810963.ece"
+    },
+    {
+      "point": "The issue of policyholders being forced to fight in court highlights the potential conflict between private interests and state action under Indian law.",
+      "whyInNews": "It touches upon fundamental rights and judicial review – key areas for UPSC preparation.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/should-the-policy-holder-have-to-fight/article71810297.ece"
+    },
+    {
+      "point": "Coconut oil prices have decreased due to weak domestic demand and increased inventory levels.",
+      "whyInNews": "This reflects a shift in consumer behavior and supply chain dynamics within the agricultural commodity market.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/coconut-oil-copra-prices-drop-amid-weak-demand-and-rising-inventory/article71812986.ece"
+    },
+    {
+      "point": "The United Kingdom continues to assert its sovereignty over the Falkland Islands, raising complex geopolitical issues for India.",
+      "whyInNews": "This highlights ongoing territorial disputes and their potential impact on international relations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/who-gets-to-claim-the-falklands-green-humour-by-rohan-chakravarty/article71790588.ece"
+    },
+    {
+      "point": "India and the United Kingdom have reached an understanding to move forward with negotiations regarding a comprehensive free trade agreement.",
+      "whyInNews": "The G20 summit provided a platform for high-level discussions on global trade priorities.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/narendra-modi-andy-burnham-meeting-india-uk-trade-target-2030-11005152/"
+    },
+    {
+      "point": "Over 50 people are feared trapped in the Chinakuri coal mine following an explosion.",
+      "whyInNews": "Rescue efforts are underway amidst toxic gas concerns, highlighting immediate safety and rescue operations.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece"
+    },
+    {
+      "point": "India has the highest number of road deaths globally, averaging 21 deaths per hour primarily due to straight roads and clear weather conditions.",
+      "whyInNews": "The headline highlights a critical public safety concern – excessive road fatalities – demanding attention from policymakers and relevant authorities.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/21-deaths-every-hour-why-india-deaths-happen-on-clear-roads-11004803/"
+    },
+    {
+      "point": "The attack highlights ongoing terrorist activities within Pakistan targeting the Baloch population.",
+      "whyInNews": "Pakistan’s failure to address public discontent in Balochistan represents a significant security risk and potential spillover effect.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1998,
+      "point": "Yugoslav Wars: The Yugoslav Army ambushes a group of Kosovo Liberation Army fighters attempting to smuggle weapons from Albania into Kosovo, killing 36.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1995,
+      "point": "Yugoslav Wars: The Dayton Agreement is signed in Paris by the leaders of the Federal Republic of Yugoslavia, Croatia, and Bosnia and Herzegovina. On the same day, NATO began ground peacekeeping operations in Bosnia and...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1994,
+      "point": "Construction begins on the Three Gorges Dam on the Yangtze river.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1971,
+      "point": "Bangladesh Liberation War: Over 200 of East Pakistan's intellectuals are executed by the Pakistan Army and their local allies. (The date is commemorated in Bangladesh as Martyred Intellectuals Day.)",
+      "gs": "GS1"
+    },
+    {
+      "year": 1962,
+      "point": "NASA's Mariner 2 becomes the first spacecraft to fly by Venus.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1907,
+      "point": "The Thomas W. Lawson, the largest ever ship without a heat engine, runs aground and founders near the Hellweather's Reef within the Isles of Scilly in a gale. The pilot and 15 seamen die.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1900,
+      "point": "Quantum mechanics: Max Planck presents a theoretical derivation of his black-body radiation law (quantum theory) at the Physic Society in Berlin.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1814,
+      "point": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1812,
+      "point": "The French invasion of Russia comes to an end as the remnants of the Grande Armée are expelled from Russia.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1780,
+      "point": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "Twenty-five years after the 2001 attack, investigations are re-examining the lapses that allowed terrorists to breach security at Parliament House.",
+    "The attack highlights ongoing terrorist activities within Pakistan targeting the Baloch population.",
+    "India's crude oil import value has decreased by 41% due to reduced purchases from Russia amid broader contraction of Russian fossil fuel exports.",
+    "The attack highlights ongoing terrorism threats originating from Pakistan targeting vulnerable regions within India.",
+    "Prime Minister's Defence Adviser reported positive progress in talks with the Kuki-Chin National Front regarding the release of three hostages.",
+    "India-Australia trade has surged significantly."
+  ]
+}
