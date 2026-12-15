@@ -1,185 +1,185 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "currentAffairs": [
     {
-      "point": "Officers are prohibited from using their discretion or personal bias when executing laws.",
-      "whyInNews": "The story emphasizes the importance of rule-of-law and accountability within government structures.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/opinion/editorials/allahabad-high-court-satyam-verma-nsa-detention-11004346/"
+      "point": "India’s ‘sustained comparative advantage’ hinges on the evolving US tariffs structure.",
+      "whyInNews": "The U.S. is still finalizing its tariff policies, creating uncertainty for India's trade agreements.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece"
     },
     {
-      "point": "Subsidising supply without ensuring demand could stress Sagarmala 2.0.",
-      "whyInNews": "The summary directly addresses a key concern regarding the efficiency and potential pitfalls of a major government initiative.",
+      "point": "The Gujarat government has approved the construction of a four-lane Namo Shakti Expressway connecting Pipavav port to Deesa.",
+      "whyInNews": "This project is being highlighted due to its projected impact on travel time and infrastructure development within Gujarat.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/gujarat-approves-37572-cr-namo-shakti-expressway-from-pipavav-port-to-deesa/article71819239.ece"
+    },
+    {
+      "point": "The IPCC is delaying the publication of its reports due to disagreements among nations regarding timelines for a 2028 climate action review.",
+      "whyInNews": "This delay has significant implications for India’s ability to influence and contribute to international climate negotiations.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece"
+    },
+    {
+      "point": "European Union lawmakers have proposed lowering the target for tailpipe emissions in vehicles to 90% by 2035, delaying the complete phase-out of polluting cars.",
+      "whyInNews": "This reflects a strategic shift driven by competitive pressures from China and has implications for international climate agreements.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece"
+    },
+    {
+      "point": "India and the U.S. have reached an ‘Interim Bilateral Trade Agreement’ to provide certainty for exporters.",
+      "whyInNews": "This agreement is a concrete step in shaping India's trade policy within the context of global economic shifts.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
+    },
+    {
+      "point": "India and the U.S. have reached an interim trade agreement maintaining key aspects of their previous arrangement.",
+      "whyInNews": "This reflects ongoing efforts to manage trade relations between two major economies.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece"
+    },
+    {
+      "point": "India has agreed to reduce tariffs on US goods as part of an interim trade deal.",
+      "whyInNews": "The agreement raises concerns about potential disadvantages for Indian exporters and the broader implications for India’s trade policy.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-interim-deal-experts-flag-one-sided-concessions-warn-of-precedent-for-future-trade-deals/article71819404.ece"
+    },
+    {
+      "point": "The Sagarmala 2.0 scheme is being criticised for potentially subsidizing port infrastructure without adequately addressing demand generation.",
+      "whyInNews": "Experts are raising concerns about the potential financial strain and lack of strategic focus within the ambitious port development initiative.",
       "gs": "GS2",
       "topic": "Governance",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/ports-in-a-storm-on-sagarmala-20/article71810950.ece"
     },
     {
-      "point": "India's Wholesale Price Index (WPI) inflation eased to 11.92% in November.",
-      "whyInNews": "This reflects ongoing inflationary pressures within the Indian economy and is a key indicator for policymakers.",
+      "point": "The EU Ambassador announced the impending signing of a Free Trade Agreement between India and the European Union.",
+      "whyInNews": "This FTA represents a major trade deal with significant GDP contribution and impacts global economic relations.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/wpi-inflation-eases-to-1192-in-november/article71813090.ece"
+      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece"
     },
     {
-      "point": "Tea prices experienced a subdued drop due to elevated arrival volumes at the Coonoor tea auction platform.",
-      "whyInNews": "This reflects market dynamics and supply-demand pressures within India’s key agricultural commodity sector.",
+      "point": "India and the United States have finalized a trade agreement aiming to reduce tariffs and non-tariff barriers.",
+      "whyInNews": "The deal is expected to provide businesses on both sides with market access and greater certainty regarding trade regulations.",
       "gs": "GS3",
-      "topic": "Agriculture",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece"
+    },
+    {
+      "point": "India and the United States have reached an interim trade agreement aiming to double bilateral trade to $500 billion by 2030.",
+      "whyInNews": "The pact represents a key step in furthering India’s economic liberalization efforts and strengthening its strategic partnerships.",
+      "gs": "GS3",
+      "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/subdued-demand-hit-tea-prices-in-coonoor-auctions/article71813504.ece"
+      "url": "https://www.thehindubusinessline.com/economy/trump-modi-announce-conclusion-of-india-us-interim-trade-pact-negotiations/article71815698.ece"
     },
     {
-      "point": "Scientists are arguing that keeping GFD-22 in a dank enclosure is cruel and offers no conservation value.",
-      "whyInNews": "This case raises fundamental questions about the purpose of rescue facilities for large carnivores.",
-      "gs": "GS2",
-      "topic": "IR",
+      "point": "Sand is defined as mineral grains and rock fragments less than two millimeters in size, originating from the breakdown of larger rocks over extended geological timescales.",
+      "whyInNews": "The story emphasizes the long-term processes involved in sand formation, a key element for understanding erosion, sedimentation, and coastal geomorphology.",
+      "gs": "GS1",
+      "topic": "Geography",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece"
+      "url": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece"
     },
     {
-      "point": "The government has implemented new rules mandating SIM card linkage to WhatsApp, raising concerns about data privacy and freedom of expression.",
-      "whyInNews": "This directly impacts digital rights and is a key policy change being debated within the context of national security and citizen liberties.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-sim-binding-govt-u-turn-logout-rules-2027-11004900/"
-    },
-    {
-      "point": "India is pursuing a new trade deal with Canada following the conclusion of previous agreements.",
-      "whyInNews": "The headline frames this as an opportunity to strengthen India’s domestic economic policies and competitiveness.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/opinion/editorials/india-canada-free-trade-deal-11004341/"
-    },
-    {
-      "point": "The Delimitation Commission is reviewing the revised list of assembly segments for upcoming elections.",
-      "whyInNews": "Concerns are being raised about the commission’s approach and potential legal challenges to its decisions.",
+      "point": "The Delimitation Commission’s approach raises concerns about transparency and accountability in redrawing constituency boundaries.",
+      "whyInNews": "This reflects a critical assessment of the ongoing delimitation exercise, impacting electoral dynamics.",
       "gs": "GS2",
       "topic": "Polity",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/new-road-map-on-delimitation-assent/article71810963.ece"
     },
     {
-      "point": "The issue of policyholders being forced to fight in court highlights the potential conflict between private interests and state action under Indian law.",
-      "whyInNews": "It touches upon fundamental rights and judicial review – key areas for UPSC preparation.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/should-the-policy-holder-have-to-fight/article71810297.ece"
-    },
-    {
-      "point": "Coconut oil prices have decreased due to weak domestic demand and increased inventory levels.",
-      "whyInNews": "This reflects a shift in consumer behavior and supply chain dynamics within the agricultural commodity market.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/coconut-oil-copra-prices-drop-amid-weak-demand-and-rising-inventory/article71812986.ece"
-    },
-    {
-      "point": "The United Kingdom continues to assert its sovereignty over the Falkland Islands, raising complex geopolitical issues for India.",
-      "whyInNews": "This highlights ongoing territorial disputes and their potential impact on international relations.",
+      "point": "The anti-immigration German far-right party is establishing a 'coordination office for remigration'.",
+      "whyInNews": "This reflects growing concerns about immigration and potential shifts in European policy that India needs to monitor.",
       "gs": "GS2",
       "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/who-gets-to-claim-the-falklands-green-humour-by-rohan-chakravarty/article71790588.ece"
+      "url": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece"
     },
     {
-      "point": "India and the United Kingdom have reached an understanding to move forward with negotiations regarding a comprehensive free trade agreement.",
-      "whyInNews": "The G20 summit provided a platform for high-level discussions on global trade priorities.",
+      "point": "The price of an LPG cylinder has been reduced by ₹500 under the deposit scheme.",
+      "whyInNews": "This reflects changes in fuel pricing policies and consumer subsidies managed by the government.",
       "gs": "GS3",
       "topic": "Economy",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/india/narendra-modi-andy-burnham-meeting-india-uk-trade-target-2030-11005152/"
-    },
-    {
-      "point": "Over 50 people are feared trapped in the Chinakuri coal mine following an explosion.",
-      "whyInNews": "Rescue efforts are underway amidst toxic gas concerns, highlighting immediate safety and rescue operations.",
-      "gs": "GS3",
-      "topic": "Disaster",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece"
-    },
-    {
-      "point": "India has the highest number of road deaths globally, averaging 21 deaths per hour primarily due to straight roads and clear weather conditions.",
-      "whyInNews": "The headline highlights a critical public safety concern – excessive road fatalities – demanding attention from policymakers and relevant authorities.",
-      "gs": "GS3",
-      "topic": "Disaster",
-      "source": "Indian Express",
-      "url": "https://indianexpress.com/article/explained/21-deaths-every-hour-why-india-deaths-happen-on-clear-roads-11004803/"
-    },
-    {
-      "point": "The attack highlights ongoing terrorist activities within Pakistan targeting the Baloch population.",
-      "whyInNews": "Pakistan’s failure to address public discontent in Balochistan represents a significant security risk and potential spillover effect.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece"
+      "url": "https://www.thehindu.com/business/Industry/10-kg-lpg-refill-gets-500-price-cut-under-deposit-scheme/article71813648.ece"
     }
   ],
   "history": [
     {
-      "year": 1998,
-      "point": "Yugoslav Wars: The Yugoslav Army ambushes a group of Kosovo Liberation Army fighters attempting to smuggle weapons from Albania into Kosovo, killing 36.",
+      "year": 1973,
+      "point": "John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10.",
       "gs": "GS1"
     },
     {
-      "year": 1995,
-      "point": "Yugoslav Wars: The Dayton Agreement is signed in Paris by the leaders of the Federal Republic of Yugoslavia, Croatia, and Bosnia and Herzegovina. On the same day, NATO began ground peacekeeping operations in Bosnia and...",
+      "year": 1973,
+      "point": "The American Psychiatric Association votes 13–0 to remove homosexuality from its official list of psychiatric disorders, the Diagnostic and Statistical Manual of Mental Disorders.",
       "gs": "GS1"
     },
     {
-      "year": 1994,
-      "point": "Construction begins on the Three Gorges Dam on the Yangtze river.",
+      "year": 1970,
+      "point": "Soviet spacecraft Venera 7 successfully lands on Venus. It is the first successful soft landing on another planet.",
       "gs": "GS1"
     },
     {
-      "year": 1971,
-      "point": "Bangladesh Liberation War: Over 200 of East Pakistan's intellectuals are executed by the Pakistan Army and their local allies. (The date is commemorated in Bangladesh as Martyred Intellectuals Day.)",
+      "year": 1967,
+      "point": "The Silver Bridge collapses, killing 46 people.",
       "gs": "GS1"
     },
     {
-      "year": 1962,
-      "point": "NASA's Mariner 2 becomes the first spacecraft to fly by Venus.",
+      "year": 1965,
+      "point": "Project Gemini: Gemini 6A, crewed by Wally Schirra and Thomas Stafford, is launched from Cape Kennedy, Florida. Four orbits later, it achieves the first space rendezvous, with Gemini 7.",
       "gs": "GS1"
     },
     {
-      "year": 1907,
-      "point": "The Thomas W. Lawson, the largest ever ship without a heat engine, runs aground and founders near the Hellweather's Reef within the Isles of Scilly in a gale. The pilot and 15 seamen die.",
+      "year": 1961,
+      "point": "Eichmann trial: Adolf Eichmann is sentenced to death after being found guilty by an Israeli court of 15 criminal charges, including charges of crimes against humanity, crimes against the Jewish people, and membership of...",
       "gs": "GS1"
     },
     {
-      "year": 1900,
-      "point": "Quantum mechanics: Max Planck presents a theoretical derivation of his black-body radiation law (quantum theory) at the Physic Society in Berlin.",
+      "year": 1960,
+      "point": "Richard Pavlick is arrested for plotting to assassinate U.S. President-Elect John F. Kennedy.",
       "gs": "GS1"
     },
     {
-      "year": 1814,
-      "point": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
+      "year": 1960,
+      "point": "King Mahendra of Nepal suspends the country's constitution, dissolves parliament, dismisses the cabinet, and imposes direct rule.",
       "gs": "GS1"
     },
     {
-      "year": 1812,
-      "point": "The French invasion of Russia comes to an end as the remnants of the Grande Armée are expelled from Russia.",
+      "year": 1945,
+      "point": "Occupation of Japan/Shinto Directive: General Douglas MacArthur orders that Shinto be abolished as the state religion of Japan.",
       "gs": "GS1"
     },
     {
-      "year": 1780,
-      "point": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York.",
+      "year": 1943,
+      "point": "World War II: The Battle of Arawe begins during the New Britain campaign.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "Officers are prohibited from using their discretion or personal bias when executing laws.",
+    "Subsidising supply without ensuring demand could stress Sagarmala 2.0.",
+    "India's Wholesale Price Index (WPI) inflation eased to 11.92% in November.",
     "Twenty-five years after the 2001 attack, investigations are re-examining the lapses that allowed terrorists to breach security at Parliament House.",
     "The attack highlights ongoing terrorist activities within Pakistan targeting the Baloch population.",
-    "India's crude oil import value has decreased by 41% due to reduced purchases from Russia amid broader contraction of Russian fossil fuel exports.",
-    "The attack highlights ongoing terrorism threats originating from Pakistan targeting vulnerable regions within India.",
-    "Prime Minister's Defence Adviser reported positive progress in talks with the Kuki-Chin National Front regarding the release of three hostages.",
-    "India-Australia trade has surged significantly."
+    "India's crude oil import value has decreased by 41% due to reduced purchases from Russia amid broader contraction of Russian fossil fuel exports."
   ]
 }
