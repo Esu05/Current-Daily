@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "currentAffairs": [
+    {
+      "point": "The widespread adoption of improved sanitation facilities fueled the demographic boom in the 20th century.",
+      "whyInNews": "This is a fundamental factor underpinning global population trends and has significant implications for resource management and urban planning.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-economics/nitrogen-fertilisers-haber-bosch-process-population-urbanisation-11008070/"
+    },
+    {
+      "point": "Dario Amodei, Anthropic’s CEO, engaged in an unconventional conversation with his horse, sparking discussion about the nature of AI development and human interaction with technology.",
+      "whyInNews": "The story highlights a potentially significant trend – increased focus on advanced AI models and their implications for understanding intelligence itself.",
+      "gs": "GS3",
+      "topic": "Sci-Tech",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/anthropic-ceo-dario-amodei-talks-to-his-horse-the-successful-have-better-lessons-than-that-11007357/"
+    },
+    {
+      "point": "Inflation remains above the Reserve Bank of India's upper tolerance limit of 4% in November.",
+      "whyInNews": "This indicates a persistent challenge for monetary policy and requires careful monitoring by policymakers.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
+    },
+    {
+      "point": "India’s retail inflation rose to 6.17% in November, exceeding the Reserve Bank of India's upper tolerance limit.",
+      "whyInNews": "The increase highlights persistent inflationary pressures within the Indian economy and necessitates RBI policy responses.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/videos/indias-inflation-hits-617-why-are-prices-still-rising-the-hindu-editorial/article71822048.ece"
+    },
+    {
+      "point": "Farmers’ organisations are seeking higher agricultural allocations from the Union Budget in response to potential weather-related losses due to El Niño.",
+      "whyInNews": "The news highlights a key vulnerability within India's agrarian economy and links it directly to budgetary policy considerations.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rabi-crops-face-bigger-el-nino-threat-as-farm-stress-deepens/article71818525.ece"
+    },
+    {
+      "point": "India and the US are finalizing a trade agreement that could improve tariff access for key export sectors.",
+      "whyInNews": "The deal is being touted as potentially boosting employment through increased exports in food processing and labour-intensive industries.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-may-boost-food-processing-and-labour-intensive-exports/article71821858.ece"
+    },
+    {
+      "point": "Scientists are investigating bacterial quorum sensing for applications in bioremediation and antimicrobial strategies.",
+      "whyInNews": "The concept of ‘social networking’ among bacteria is a relatively new area of scientific research with potential implications for environmental management.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece"
+    },
+    {
+      "point": "CCTV footage shows shooters fleeing near Mumbai mall following an attack on an Ekta Kapoor office.",
+      "whyInNews": "This incident highlights a recent criminal event and its immediate aftermath involving potential suspects.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/ekta-kapoor-balaji-telefilms-shooters-cctv-footage-andheri-infinity-mall-11008244/"
+    },
+    {
+      "point": "The Supreme Court has scheduled hearings on bail pleas filed by Umar Khalid and Sharjeel Imam in the 2020 Delhi Riots case.",
+      "whyInNews": "This marks a crucial step in the ongoing legal proceedings related to one of India’s most sensitive and debated events.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece"
+    },
+    {
+      "point": "The Board of Control for Cricket in India (BCCI) has issued a gag order restricting Gautam Gambhir from making public statements regarding the organization’s decisions.",
+      "whyInNews": "This highlights potential conflicts between individual players and governing bodies, raising questions about freedom of speech within sports administration.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/gautam-gambhirs-tirade-bccis-gag-order-do-indian-cricket-a-disservice-11007356/"
+    },
+    {
+      "point": "India must prioritize establishing a mixed-ownership computing economy to mitigate risks associated with reliance on single providers.",
+      "whyInNews": "The Azure outage underscores the need for diversification of cloud services and greater government oversight in critical infrastructure.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece"
+    },
+    {
+      "point": "An anthrax outbreak caused by consuming infected hippo meat in Kenya demonstrates the risks associated with unregulated hunting of wild animals and illegal wildlife trade.",
+      "whyInNews": "This event underscores a significant threat to public health and biodiversity conservation.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece"
+    },
+    {
+      "point": "Rajesh Agrawal indicated that the U.S.’s final tariff structure remains uncertain due to ongoing adjustments.",
+      "whyInNews": "This news directly relates to trade policy and its potential impact on India’s economic relations with a major trading partner.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece"
+    },
+    {
+      "point": "India and the European Union are set to sign a landmark Free Trade Agreement (FTA) offering wider access to EU markets for Indian exporters.",
+      "whyInNews": "This agreement represents a key development in India’s trade policy and its engagement with major economic blocs.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-eu-set-to-sign-landmark-fta-later-today-an-explainer/article71821857.ece"
+    },
+    {
+      "point": "India’s children are already experiencing the detrimental effects of climate change due to constrained opportunities for learning and growth.",
+      "whyInNews": "The headline highlights a specific vulnerability – children – within the broader issue of climate change impacts.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1986,
+      "point": "The Jeltoqsan riots erupt in Alma-Ata, Kazakh SSR, in response to Soviet leader Mikhail Gorbachev's dismissal of ethnic Kazakh Dinmukhamed Kunaev, the First Secretary of the Communist Party of Kazakhstan, and his...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1883,
+      "point": "Tonkin Campaign: French forces capture the Sơn Tây citadel.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1997,
+      "point": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "India’s ‘sustained comparative advantage’ hinges on the evolving US tariffs structure.",
+    "The Gujarat government has approved the construction of a four-lane Namo Shakti Expressway connecting Pipavav port to Deesa.",
+    "The IPCC is delaying the publication of its reports due to disagreements among nations regarding timelines for a 2028 climate action review.",
+    "Officers are prohibited from using their discretion or personal bias when executing laws.",
+    "Subsidising supply without ensuring demand could stress Sagarmala 2.0.",
+    "India's Wholesale Price Index (WPI) inflation eased to 11.92% in November."
+  ]
+}
