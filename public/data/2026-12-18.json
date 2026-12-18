@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-18",
+  "currentAffairs": [
+    {
+      "point": "The Supreme Court has flagged the role of PCBs as clearinghouses for unchecked industrial development along the Palar River.",
+      "whyInNews": "This signifies a legal challenge and potential regulatory action concerning environmental degradation caused by industrial activity.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
+    },
+    {
+      "point": "A newly enacted legislation facilitates wider access to the Justice Department’s previously withheld Epstein-related materials by Congress members, state attorneys general, and victims.",
+      "whyInNews": "This represents a critical shift in transparency regarding past investigations involving powerful individuals and raises questions about government accountability.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/deciphering-what-might-be-in-new-round-of-epstein-files-no-easy-task/article71828813.ece"
+    },
+    {
+      "point": "India has signed a historic Free Trade Agreement (FTA) with the European Union covering approximately two billion people and a quarter of global GDP.",
+      "whyInNews": "The FTA signifies a major step in India’s integration into the global economy and reflects evolving geopolitical partnerships.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
+    },
+    {
+      "point": "Lalitha C, the widow of Hatsun Agro’s Chairman, has died.",
+      "whyInNews": "The news is reported by stock exchanges due to her association with the promoter group and shareholding.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/hatsun-agro-promoter-group-member-and-chairmans-wife-lalitha-c-dies/article71828512.ece"
+    },
+    {
+      "point": "The Reserve Bank of India has directed banks to adopt post-quantum cryptography by 2029 to mitigate the risks posed by quantum computers.",
+      "whyInNews": "This directive establishes a crucial timeline and mandates technological upgrades within the banking sector, directly impacting financial stability.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
+    },
+    {
+      "point": "Half of the paddy cultivated area in Punjab has been burned using satellite-derived data to monitor stubble clearing practices.",
+      "whyInNews": "The report highlights a concerning trend – widespread agricultural burning – which contributes significantly to air pollution and is a key focus for environmental policy.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/half-of-paddy-cultivated-area-in-punjab-burnt-for-stubble-clearing-report/article71827673.ece"
+    },
+    {
+      "point": "Thirty-six miners were killed in an explosion at a West Bengal coal mine, prompting a central safety audit.",
+      "whyInNews": "The incident highlights critical issues related to mining regulations and worker safety within India’s key energy sector.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+    },
+    {
+      "point": "Sixteen people were killed in Australia’s deadliest mass shooting in three decades.",
+      "whyInNews": "This event highlights vulnerabilities related to gun control and requires analysis of the response by law enforcement and government agencies.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece"
+    },
+    {
+      "point": "India has secured favorable tariff arrangements with the EU and U.S., mitigating potential disruptions in international trade flows.",
+      "whyInNews": "The ongoing framing of environmental measures by the EU and finalization of tariffs by the US necessitate India’s strategic engagement to protect its economic interests.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece"
+    },
+    {
+      "point": "India and the European Union have signed a Free Trade Agreement (FTA) that includes specific provisions to protect Intellectual Property Rights for the pharmaceutical and medical technology sectors.",
+      "whyInNews": "The agreement’s success hinges on regulatory alignment and technological collaboration, representing a significant shift in trade dynamics.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-eu-fta-pharma-gets-ipr-safeguards-medtech-eyes-export-and-technology-gains/article71827527.ece"
+    },
+    {
+      "point": "ISRO conducted a test validating the design of the main parachute for its Gaganyaan lunar mission.",
+      "whyInNews": "This represents a critical step in India’s ambitious manned spaceflight program.",
+      "gs": "GS3",
+      "topic": "Sci-Tech",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+    },
+    {
+      "point": "The Supreme Court has banned construction within the 100-year floodplain zone of the Ganga River to mitigate pollution and preserve its natural ecosystem.",
+      "whyInNews": "This decision reflects growing concerns about environmental degradation and highlights the judiciary’s role in safeguarding critical water resources.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece"
+    },
+    {
+      "point": "A senior police chief's WhatsApp account was hacked, leading to an attempted extortion scam.",
+      "whyInNews": "This incident underscores the need for robust cybersecurity protocols within government agencies and potential threats to sensitive information.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/nagaland-police-chiefs-whatsapp-account-hacked-scammer-seeks-money-from-his-contacts/article71828300.ece"
+    },
+    {
+      "point": "Chhattisgarh government has ordered the rehabilitation of displaced Adivasi communities following protests related to mining activities.",
+      "whyInNews": "The urgency highlighted suggests a potential escalation or renewed focus on this long-standing issue requiring monitoring by UPSC candidates.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece"
+    },
+    {
+      "point": "Netflix has secured exclusive broadcast rights to the 2030 and 2034 FIFA World Cups in English and Spanish-language U.S. markets.",
+      "whyInNews": "This reflects a shift towards streaming services as primary sports broadcasters and impacts India’s potential future broadcasting deals.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1999,
+      "point": "NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1932,
+      "point": "The Chicago Bears defeat the Portsmouth Spartans in the first NFL playoff game to win the NFL Championship.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1118,
+      "point": "The city of Zaragoza is conquered by king Alfonso I of Aragon from the Almoravid.",
+      "gs": "GS1"
+    },
+    {
+      "year": 2017,
+      "point": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1958,
+      "point": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1792,
+      "point": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "The Centre has introduced new regulations simplifying the process for buying and selling used cars.",
+    "The RJD and Congress have announced an alliance, potentially impacting the formation of coalitions ahead of upcoming elections.",
+    "The Chhattisgarh government must urgently rehabilitate displaced Adivasi communities following protests related to mining projects.",
+    "The widespread adoption of improved sanitation facilities fueled the demographic boom in the 20th century.",
+    "Dario Amodei, Anthropic’s CEO, engaged in an unconventional conversation with his horse, sparking discussion about the nature of AI development and human interaction with technology.",
+    "Inflation remains above the Reserve Bank of India's upper tolerance limit of 4% in November."
+  ]
+}
