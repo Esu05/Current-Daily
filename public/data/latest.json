@@ -1,185 +1,185 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "currentAffairs": [
     {
-      "point": "The ongoing 2025 Air India crash investigation is being conducted with apparent disregard for prioritizing passenger safety over reputational concerns of the involved parties.",
-      "whyInNews": "This highlights a potential systemic issue within investigative processes and raises questions about regulatory oversight in critical sectors.",
+      "point": "A blast at the Chinakuri pit in Jharkhand resulted in 42 deaths, exposing ongoing safety deficiencies within India’s coal mines.",
+      "whyInNews": "The incident underscores systemic failures regarding worker protection and regulatory oversight in a vital sector of the Indian economy.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/videos/safety-undermined-on-the-chinakuri-mine-disaster-the-hindu-editorial/article71834227.ece"
+    },
+    {
+      "point": "The Bank Union Federation (UBFU) opposes the government’s proposed increase in FDI limits within Public Sector Banks.",
+      "whyInNews": "This reflects a broader discussion about privatization of banks and its implications for India's financial stability.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
+    },
+    {
+      "point": "Air India has filed a police complaint regarding a ₹2.5-crore aircraft parts theft from Delhi airport stores.",
+      "whyInNews": "The incident highlights vulnerabilities in government logistics and raises questions about accountability within public sector entities.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-files-police-complaint-over-alleged-25-crore-theft-of-aircraft-parts/article71835511.ece"
+    },
+    {
+      "point": "A study from the University of Glasgow found that preventive dosing of statins significantly lowered rates of death and hospitalization due to cardiovascular disease.",
+      "whyInNews": "This research provides updated evidence on a widely used pharmaceutical intervention with direct relevance to public health policy and patient outcomes.",
+      "gs": "GS2",
+      "topic": "Social Justice",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece"
+    },
+    {
+      "point": "Rajya Sabha member Kapil Sibal has accused the central government of attempting to target the Opposition through FIRs.",
+      "whyInNews": "This highlights a potential conflict between executive power and parliamentary oversight.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece"
+    },
+    {
+      "point": "The 2025 Air India crash investigation is being conducted with apparent disregard for prioritizing passenger safety over reputational concerns of the airline.",
+      "whyInNews": "This highlights a potential systemic failure in investigations involving critical infrastructure and raises questions about regulatory oversight.",
       "gs": "GS3",
       "topic": "Disaster",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/sealed-cover-up-on-the-court-and-the-2025-air-india-crash-investigation/article71831607.ece"
     },
     {
-      "point": "India is allowing fifteen European Union bank branches to operate within the country over a four-year period as part of an FTA.",
-      "whyInNews": "This reflects ongoing efforts by the Indian government to attract foreign investment and diversify its financial sector, building on UPI's success.",
+      "point": "The Reserve Bank of India (RBI) increased the repo rate by 50 basis points to 6% in December.",
+      "whyInNews": "This action reflects the central bank’s response to inflationary pressures and its calibrated tightening stance on monetary policy.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+      "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
     },
     {
-      "point": "A crop insurance pilot program has been launched in four states of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan covering losses incurred by farmers under the scheme.",
-      "whyInNews": "The initiative is a recent government effort to address farmer distress through innovative risk mitigation strategies.",
-      "gs": "GS3",
-      "topic": "Agriculture",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/crop-insurance-pilot-launched-in-4-states-claims-to-be-paid-on-losses-of-each-policy-holder-farmer/article71831763.ece"
-    },
-    {
-      "point": "Half of the paddy cultivated area in Punjab has been burned using satellite-derived data to monitor stubble clearing practices.",
-      "whyInNews": "The report highlights a concerning trend – widespread agricultural burning – which contributes significantly to air pollution and is a key focus for environmental policy.",
+      "point": "Mohandas Pai advocates for increased workforce expansion and higher minimum wage levels to address regional unemployment disparities.",
+      "whyInNews": "This reflects ongoing debates surrounding economic policy and social welfare within India.",
       "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/half-of-paddy-cultivated-area-in-punjab-burnt-for-stubble-clearing-report/article71827673.ece"
+      "topic": "Social Justice",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/budget-2027-jobs-higher-minimum-wages-should-top-priorities-says-mohandas-pai/article71834776.ece"
     },
     {
-      "point": "Forty-two miners have died in a West Bengal coal mine explosion following a ventilation fan failure.",
-      "whyInNews": "Rescue operations are ongoing with the death toll rising and highlighting critical issues of safety regulations within India’s mining sector.",
-      "gs": "GS3",
-      "topic": "Disaster",
+      "point": "Dowry demands continue to evolve beyond traditional forms, now including financial expectations related to education and career prospects.",
+      "whyInNews": "The story illustrates a continuing societal pressure on families to invest heavily in their sons' futures through monetary means.",
+      "gs": "GS2",
+      "topic": "Social Justice",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+      "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece"
     },
     {
       "point": "A major accident at the Chinakuri coal mine in Meghalaya has exposed serious shortcomings in Indian coal mine safety regulations and operational practices.",
-      "whyInNews": "The disaster underscores the urgent need for a comprehensive review and overhaul of mining standards to prevent future tragedies and protect worker lives.",
+      "whyInNews": "This event underscores the urgent need for comprehensive reforms within India’s mining industry to prevent future tragedies and protect worker lives.",
       "gs": "GS3",
       "topic": "Disaster",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece"
     },
     {
-      "point": "Government proposes increasing Foreign Direct Investment (FDI) limits within Public Sector Banks (PSBs).",
-      "whyInNews": "This move is being viewed as a prelude to privatization of PSBs and raises concerns about financial stability.",
+      "point": "BSF killed an armed intruder along the Punjab-Pakistan border after Pakistan made a claim of civilian killing.",
+      "whyInNews": "The incident underscores ongoing security challenges at the Line of Control and India’s operational response.",
       "gs": "GS3",
-      "topic": "Economy",
+      "topic": "Security",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
+      "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece"
     },
     {
-      "point": "Canada has committed $250 billion over 15 years to invest in India under the Canada-India CEPA agreement.",
-      "whyInNews": "This represents a major trade and investment pact with strategic implications for resource access.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/canada-commits-250-billion-investment-in-india-over-15-years-under-cepa-goyal/article71832036.ece"
-    },
-    {
-      "point": "The official announcement of iodine’s discovery was delayed by approximately two years following its initial observation.",
-      "whyInNews": "This delay underscores the challenges faced in establishing scientific discoveries and highlights the importance of rigorous verification processes.",
-      "gs": "GS1",
-      "topic": "History",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/when-iodines-discovery-was-finally-announced/article71719829.ece"
-    },
-    {
-      "point": "The Supreme Court has banned construction within the 100-year floodplain zone of the Ganga River to mitigate pollution and preserve its natural ecosystem.",
-      "whyInNews": "This decision reflects growing concerns about environmental degradation and highlights the judiciary’s role in safeguarding critical water resources.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece"
-    },
-    {
-      "point": "The Supreme Court has flagged the role of PCBs as clearinghouses for unchecked industrial development along the Palar River.",
-      "whyInNews": "This signifies a legal challenge and potential regulatory action concerning environmental degradation caused by industrial activity.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
-    },
-    {
-      "point": "India is considering calibrated tariff cuts on imported farm goods to address concerns about subsidized imports.",
-      "whyInNews": "The move reflects ongoing debates surrounding trade liberalization and the impact of government support on domestic agricultural sectors.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/india-to-offer-calibrated-tariff-cuts-on-farm-goods-already-imported-goyal/article71831879.ece"
-    },
-    {
-      "point": "The Andaman cobra’s unique defense mechanism – venom spitting – increases the risk of human injury and potentially misidentification by authorities.",
-      "whyInNews": "This highlights a specific ecological threat requiring attention from conservation agencies and public safety protocols.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-sole-island-dwelling-andaman-cobra-faces-conservation-challenges/article71711485.ece"
-    },
-    {
-      "point": "India’s retail sector is experiencing increased activity during the Christmas season due to rising consumer spending.",
-      "whyInNews": "This reflects broader economic trends and provides data points for analysis of consumption patterns.",
+      "point": "India’s retail sector is experiencing increased activity during the Christmas season due to rising consumer expenditure.",
+      "whyInNews": "This reflects a shift in seasonal spending patterns and provides insight into current economic trends within India.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/life-and-style/the-business-of-christmas-indias-new-season-of-spending/article71819814.ece"
     },
     {
-      "point": "The government is proposing to increase the FDI limit in SBI and other Public Sector Banks to 49%.",
-      "whyInNews": "This reflects evolving strategies regarding capital access and governance within India's banking sector.",
+      "point": "Essar Ports has secured a ₹8,000 crore bid for the development of a greenfield logistics hub in Greater Noida.",
+      "whyInNews": "The project represents a major private sector investment and contributes to India’s infrastructure capacity.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece"
+      "url": "https://www.thehindubusinessline.com/economy/logistics/essar-ports-wins-8000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/article71834857.ece"
+    },
+    {
+      "point": "The proliferation of commercial satellite networks creates new vulnerabilities related to space-based assets.",
+      "whyInNews": "Ukraine’s experience highlights the need for India to proactively address this emerging threat.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
+    },
+    {
+      "point": "PCB clearances for industrial projects are facilitating unchecked economic growth leading to severe water pollution in rivers like the Palar.",
+      "whyInNews": "This reflects ongoing concerns about environmental regulations and their enforcement within India’s development trajectory.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
     }
   ],
   "history": [
     {
-      "year": 1986,
-      "point": "Mikhail Gorbachev, leader of the Soviet Union, releases Andrei Sakharov and his wife from exile in Gorky.",
+      "year": 1999,
+      "point": "Macau is handed over to China by Portugal.",
       "gs": "GS1"
     },
     {
-      "year": 1967,
-      "point": "Harold Holt, the Prime Minister of Australia, is officially presumed dead.",
+      "year": 1991,
+      "point": "A Missouri court sentences the Palestinian militant Zein Isa and his wife Maria to death for the honor killing of their daughter Palestina.",
       "gs": "GS1"
     },
     {
-      "year": 1945,
-      "point": "John Amery, British Fascist, is executed at the age of 33 by the British Government for treason.",
+      "year": 1989,
+      "point": "The United States invasion of Panama deposes Manuel Noriega.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1988,
+      "point": "War on drugs: The United Nations agrees upon and promulgates the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, one of three major drug control treaties currently in...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1960,
+      "point": "Vietnam War: The National Liberation Front of South Vietnam, popularly known as the Viet Cong, is formally established in Tân Lập village, present day Tây Ninh province.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1951,
+      "point": "The EBR-1 in Arco, Idaho becomes the first nuclear power plant to generate electricity. The electricity powered four light bulbs.",
       "gs": "GS1"
     },
     {
       "year": 1941,
-      "point": "World War II: Adolf Hitler appoints himself as head of the Oberkommando des Heeres.",
+      "point": "World War II: First battle of the American Volunteer Group, better known as the \"Flying Tigers\", in Kunming, China.",
       "gs": "GS1"
     },
     {
-      "year": 1941,
-      "point": "World War II: Limpet mines placed by Italian divers heavily damage HMS Valiant and HMS Queen Elizabeth in Alexandria harbour.",
+      "year": 1940,
+      "point": "Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.",
       "gs": "GS1"
     },
     {
-      "year": 1929,
-      "point": "The Indian National Congress promulgates the Purna Swaraj (the Declaration of the Independence of India).",
+      "year": 1924,
+      "point": "Adolf Hitler is released from Landsberg Prison.",
       "gs": "GS1"
     },
     {
-      "year": 1920,
-      "point": "King Constantine I is restored as King of the Hellenes after the death of his son Alexander of Greece and a plebiscite.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1907,
-      "point": "Two hundred thirty-nine coal miners die in the Darr Mine Disaster in Jacobs Creek, Pennsylvania.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1776,
-      "point": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\".",
-      "gs": "GS1"
-    },
-    {
-      "year": 1984,
-      "point": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
+      "year": 1951,
+      "point": "Experimental Breeder Reactor I (EBR-I) near Arco, Idaho, U.S., became the world's first operating nuclear power plant, generating electricity to turn on four 200-watt light bulbs.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "The ongoing 2025 Air India crash investigation is being conducted with apparent disregard for prioritizing passenger safety over reputational concerns of the involved parties.",
+    "India is allowing fifteen European Union bank branches to operate within the country over a four-year period as part of an FTA.",
+    "A crop insurance pilot program has been launched in four states of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan covering losses incurred by farmers under the scheme.",
     "The Supreme Court has flagged the role of PCBs as clearinghouses for unchecked industrial development along the Palar River.",
     "A newly enacted legislation facilitates wider access to the Justice Department’s previously withheld Epstein-related materials by Congress members, state attorneys general, and victims.",
-    "India has signed a historic Free Trade Agreement (FTA) with the European Union covering approximately two billion people and a quarter of global GDP.",
-    "The Centre has introduced new regulations simplifying the process for buying and selling used cars.",
-    "The RJD and Congress have announced an alliance, potentially impacting the formation of coalitions ahead of upcoming elections.",
-    "The Chhattisgarh government must urgently rehabilitate displaced Adivasi communities following protests related to mining projects."
+    "India has signed a historic Free Trade Agreement (FTA) with the European Union covering approximately two billion people and a quarter of global GDP."
   ]
 }
