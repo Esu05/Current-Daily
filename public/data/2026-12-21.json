@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-21",
+  "currentAffairs": [
+    {
+      "point": "Law and order breakdown reported in Punjab raises concerns about internal security challenges.",
+      "whyInNews": "This news highlights a developing crisis within India that requires monitoring due to its impact on governance and national stability.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece"
+    },
+    {
+      "point": "United Kingdom Maritime Trade Operations (UKMTO) reported an unknown projectile strike against a bulk carrier in the Strait of Hormuz.",
+      "whyInNews": "This event highlights heightened security risks and potential disruptions to vital global trade routes.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece"
+    },
+    {
+      "point": "India and Canada have finalized the terms of their Comprehensive Economic Partnership Agreement (CEPA).",
+      "whyInNews": "The rapid negotiation timeline highlights a shift in bilateral relations following recent diplomatic tensions.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece"
+    },
+    {
+      "point": "The Reserve Bank of India (RBI) Monetary Policy Committee (MPC) flagged a slowing trend in auto demand due to higher EMIs and price hikes.",
+      "whyInNews": "This highlights potential risks to the Indian economy and requires understanding of monetary policy, consumer behaviour, and rural economic indicators.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/gst-driven-auto-demand-losing-steam-mpc-member-flags-slowdown/article71837875.ece"
+    },
+    {
+      "point": "Prime Minister Modi highlighted the potential for significant economic growth through new trade agreements.",
+      "whyInNews": "This reflects ongoing discussions about India’s economic strategy and its engagement with global markets.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
+    },
+    {
+      "point": "New rules regarding car sales liabilities will come into effect on January 1, 2027.",
+      "whyInNews": "This represents a concrete regulatory change with potential long-term economic implications.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/car-sale-lingering-liability-some-relief/article71837358.ece"
+    },
+    {
+      "point": "Washington is attempting to block Indian exclusivity claims regarding aromatic rice through the new US Farm Act.",
+      "whyInNews": "This highlights potential disruptions in international trade and India’s agricultural sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece"
+    },
+    {
+      "point": "SpaceX delayed the launch of its Starship super-heavy rocket due to a fuel leak during the countdown sequence.",
+      "whyInNews": "This highlights ongoing advancements and potential risks associated with ambitious space exploration projects.",
+      "gs": "GS3",
+      "topic": "Sci-Tech",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+    },
+    {
+      "point": "Vishal Singh, an undertrial, died after 17 months in custody highlighting critical issues of judicial delays and access to medical care for prisoners.",
+      "whyInNews": "This case exposes systemic problems within the Indian legal system regarding timely justice delivery and prisoner welfare.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece"
+    },
+    {
+      "point": "The 2025 Air India crash investigation is being conducted with apparent disregard for prioritizing passenger safety over reputational concerns of the airline.",
+      "whyInNews": "This highlights a potential systemic failure in investigations involving critical infrastructure and raises questions about regulatory oversight.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/sealed-cover-up-on-the-court-and-the-2025-air-india-crash-investigation/article71831607.ece"
+    },
+    {
+      "point": "Young professionals are increasingly investing in gold ETFs as part of their trading portfolios, while older investors remain committed to physical gold ownership.",
+      "whyInNews": "This highlights evolving investment trends and the role of financial instruments within the Indian gold market.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece"
+    },
+    {
+      "point": "India-EU FTA includes a minimum import price of ₹80 per kg for apples to protect domestic growers.",
+      "whyInNews": "The agreement is significant due to its potential impact on India’s agricultural trade and the establishment of specific pricing mechanisms within international agreements.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/article71837903.ece"
+    },
+    {
+      "point": "The Digital Personal Data Protection Act of 2023 lacks provisions for individuals to challenge automated decisions by designated firms.",
+      "whyInNews": "This highlights the ongoing debate surrounding data privacy and algorithmic governance in India.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece"
+    },
+    {
+      "point": "A major accident at the Chinakuri coal mine in Meghalaya has exposed serious shortcomings in Indian coal mine safety regulations and operational practices.",
+      "whyInNews": "This event underscores the urgent need for comprehensive reforms within India’s mining industry to prevent future tragedies and protect worker lives.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece"
+    },
+    {
+      "point": "Excessive credit card use can lead to debt spirals and financial distress for individuals.",
+      "whyInNews": "This is a timely reminder of responsible borrowing practices within the context of rising consumer finance trends.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/how-many-credit-cards-should-you-have/article71837353.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1991,
+      "point": "Dissolution of the Soviet Union: The leaders of 11 now effectively autonomous Soviet republics sign the Alma-Ata Protocol establishing the Commonwealth of Independent States in place of the collapsing Soviet Union.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1979,
+      "point": "Lancaster House Agreement: An independence agreement for Rhodesia is signed in London by Lord Carrington, Sir Ian Gilmour, Robert Mugabe, Joshua Nkomo, Bishop Abel Muzorewa and S.C. Mundawarara.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1973,
+      "point": "The Geneva Conference on the Arab–Israeli conflict opens.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1963,
+      "point": "\"Bloody Christmas\" begins in Cyprus, ultimately resulting in the displacement of 25,000–30,000 Turkish Cypriots and destruction of more than 100 villages.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1923,
+      "point": "United Kingdom and Nepal formally sign an agreement of friendship, called the Nepal–Britain Treaty of 1923, which superseded the Treaty of Sugauli signed in 1816.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1883,
+      "point": "The Royal Canadian Dragoons and The Royal Canadian Regiment, the first Permanent Force cavalry and infantry regiments of the Canadian Army, are formed.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1872,
+      "point": "Challenger expedition: HMS Challenger, commanded by Captain George Nares, sails from Portsmouth, England.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1844,
+      "point": "The Rochdale Society of Equitable Pioneers commences business at its cooperative in Rochdale, England, starting the Cooperative movement.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1620,
+      "point": "Plymouth Colony: William Bradford and the Mayflower Pilgrims land near what is now known as Plymouth Rock in Plymouth, Massachusetts.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1140,
+      "point": "After a siege of several weeks, the city of Weinsberg and its castle surrender to Conrad III of Germany.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "A blast at the Chinakuri pit in Jharkhand resulted in 42 deaths, exposing ongoing safety deficiencies within India’s coal mines.",
+    "The Bank Union Federation (UBFU) opposes the government’s proposed increase in FDI limits within Public Sector Banks.",
+    "Air India has filed a police complaint regarding a ₹2.5-crore aircraft parts theft from Delhi airport stores.",
+    "The ongoing 2025 Air India crash investigation is being conducted with apparent disregard for prioritizing passenger safety over reputational concerns of the involved parties.",
+    "India is allowing fifteen European Union bank branches to operate within the country over a four-year period as part of an FTA.",
+    "A crop insurance pilot program has been launched in four states of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan covering losses incurred by farmers under the scheme."
+  ]
+}
