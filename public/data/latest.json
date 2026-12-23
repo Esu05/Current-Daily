@@ -1,6 +1,86 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "currentAffairs": [
+    {
+      "point": "Banks are being urged to conduct periodic cybersecurity risk assessments to mitigate potential attacks.",
+      "whyInNews": "Following recent cyberattacks on Indian banks, this news emphasizes the urgent need for proactive vulnerability management.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece"
+    },
+    {
+      "point": "India's crude oil imports fell by 6.2% but the overall import bill surged by 54%, reflecting increased global energy prices.",
+      "whyInNews": "This highlights a critical vulnerability in India’s economy due to geopolitical instability and necessitates analysis of procurement strategies.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece"
+    },
+    {
+      "point": "The thermal power capacity under PM Surya Ghar has increased by 80% in Uttar Pradesh due to enhanced solar installations.",
+      "whyInNews": "This reflects the government's progress on its flagship scheme for promoting rooftop solar and reducing reliance on conventional energy sources.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/up-tops-in-pm-surya-ghar-with-thermal-power-capacity-increased-by-80-says-fm-sitharaman/article71846320.ece"
+    },
+    {
+      "point": "Divers from Kutch and Andaman & Nicobar Islands are conducting surveys of coral reefs during the ongoing El Niño event.",
+      "whyInNews": "This reflects a growing concern about the vulnerability of Indian marine ecosystems to climate-driven stressors.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece"
+    },
+    {
+      "point": "The CBFC muted the name ‘Ambethkar’ in the film *Makkal Kavalan* without legal basis.",
+      "whyInNews": "This highlights a potential conflict between state censorship and artistic freedom, relevant to constitutional law and governance.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece"
+    },
+    {
+      "point": "Severe storms threaten transportation infrastructure across the U.S., particularly during peak holiday travel periods.",
+      "whyInNews": "This highlights a critical vulnerability in national logistics and necessitates discussion of disaster management strategies.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece"
+    },
+    {
+      "point": "Public sector banks reported a five-year low in ₹1.36 lakh crore of loan write-offs during fiscal year 2025-26.",
+      "whyInNews": "This reflects an improvement in recovery rates alongside declining write-offs, indicating potential stabilization within the banking system – a key economic indicator.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
+    },
+    {
+      "point": "The parliamentary standing committee raised serious questions about the financial health of SpiceJet and other airlines operating in India.",
+      "whyInNews": "This highlights a potential systemic risk within the rapidly expanding Indian aviation sector requiring government attention.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/par-panel-raises-concerns-over-airline-failures-spicejet-crisis-high-airfares/article71846159.ece"
+    },
+    {
+      "point": "Researchers at CCMB have identified unique adaptations in the African catfish allowing it to survive extreme environmental conditions.",
+      "whyInNews": "This discovery highlights biological resilience and could inform conservation efforts or research into adaptation mechanisms.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+    },
+    {
+      "point": "India’s role in supplying materials to Myanmar's methamphetamine production is a key concern highlighted by the report.",
+      "whyInNews": "The story details ongoing trade flows between India and Myanmar related to drug manufacturing, necessitating monitoring and potential intervention.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tackling-the-india-myanmar-drug-trade/article71846549.ece"
+    },
     {
       "point": "Nominated members in Jammu & Kashmir’s Assembly could undermine the results of the state elections.",
       "whyInNews": "The issue raises concerns about maintaining the integrity and legitimacy of democratic institutions.",
@@ -18,168 +98,88 @@
       "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
     },
     {
-      "point": "A dedicated platform has been launched providing access to all 99 Union Budgets since 1947.",
-      "whyInNews": "This offers a unique resource for understanding India’s fiscal policy evolution and its impact on the economy.",
+      "point": "SEBI is probing SpiceJet’s auditor resignation amid financial distress and a ₹5,500 crore fundraising attempt.",
+      "whyInNews": "This directly relates to regulatory oversight of the financial sector and potential systemic risks within key industries.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/a-dedicated-platform-now-live-to-access-decode-all-99-budgets-at-one-place/article71843751.ece"
+      "url": "https://www.thehindubusinessline.com/economy/logistics/sebi-probes-spicejet-auditors-resignation-amid-financial-troubles/article71846166.ece"
     },
     {
-      "point": "ECL has agreed to provide permanent employment to the kin of six workers who died in the Chinakuri mine blast on compassionate grounds.",
-      "whyInNews": "This follows negotiations with families who initially refused DNA confirmation and highlights ECL’s response to industrial accidents and worker welfare.",
+      "point": "German-Swiss chemist Christian Freidrich Schonbein patented ‘Improvement in preparation of cotton-wool…’ relating to the creation of guncotton – a key explosive compound.",
+      "whyInNews": "The patent highlights the origins of an important military material and its impact on chemical warfare development.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece"
+    },
+    {
+      "point": "Spending time in nature reduces physiological stress responses like the sympathetic nervous system activation.",
+      "whyInNews": "The phenomenon is frequently discussed in relation to mental health benefits of green spaces.",
       "gs": "GS2",
       "topic": "Social Justice",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-blast-ecl-agrees-to-offer-permanent-jobs-to-kin-of-6-deceased-workers/article71843755.ece"
-    },
-    {
-      "point": "The Supreme Court is currently debating the legal status of the Aravallis as a ‘water source’, impacting ongoing efforts to address groundwater depletion.",
-      "whyInNews": "This debate directly relates to India’s water security and the effectiveness of conservation strategies.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece"
-    },
-    {
-      "point": "The PMUY LPG refill distribution increased by 6.5% to 49.21 crore in FY26.",
-      "whyInNews": "This reflects the scheme's ongoing expansion and penetration across beneficiary households.",
-      "gs": "GS2",
-      "topic": "Governance",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
-    },
-    {
-      "point": "Tamil Nadu has received ₹3,229 crore central assistance specifically earmarked for the implementation of micro-irrigation schemes across 13.74 lakh hectares.",
-      "whyInNews": "This reflects a national government priority to improve water management and agricultural output.",
-      "gs": "GS3",
-      "topic": "Agriculture",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/tamil-nadu-receives-3229-crore-central-assistance-for-micro-irrigation-1374-lakh-hectares-covered/article71843752.ece"
-    },
-    {
-      "point": "A camera system is being deployed in cities to provide real-time snapshots of their air quality.",
-      "whyInNews": "The initiative reflects growing concerns about urban pollution and the need for data-driven environmental management.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/infographics/2026-12-21/aqi-indian-cities-2026-cpcb-data-good-air-quality-index/index.html"
-    },
-    {
-      "point": "Parliament will discuss the Corporate Laws (Amendment) Bill.",
-      "whyInNews": "The bill aims to reform corporate governance and investment regulations in India.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece"
-    },
-    {
-      "point": "The government has introduced three Bills amending the Goods and Services Tax (GST) regime.",
-      "whyInNews": "These amendments focus on reducing tax disputes and simplifying compliance procedures within India’s GST system.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
-    },
-    {
-      "point": "Akasa Airlines is evaluating a new jet order within two years.",
-      "whyInNews": "The timeline reflects the airline's growth strategy and potential impact on India’s aviation market.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/akasa-air-eyes-ipo-by-2030-new-jet-order-within-two-years/article71843663.ece"
-    },
-    {
-      "point": "The Delimitation Commission has completed its work to redraw electoral boundaries in Jammu & Kashmir.",
-      "whyInNews": "Abdullah's accusations highlight concerns about the Centre’s approach to constitutional reform and regional autonomy.",
-      "gs": "GS2",
-      "topic": "Polity",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece"
-    },
-    {
-      "point": "Law and order breakdown reported in Punjab raises concerns about internal security challenges.",
-      "whyInNews": "This news highlights a developing crisis within India that requires monitoring due to its impact on governance and national stability.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece"
-    },
-    {
-      "point": "Kim Jong-un announced plans to further expand North Korea’s nuclear capabilities as part of the country’s military strategy.",
-      "whyInNews": "This statement reflects heightened strategic competition and potential instability in Northeast Asia with significant implications for India's foreign policy.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece"
-    },
-    {
-      "point": "State-owned Oil Marketing Companies (OMCs) incurred ₹88,153 crore in losses due to petrol and diesel sales over eight months.",
-      "whyInNews": "This highlights the fiscal strain on the government related to fuel subsidies and provides a tangible economic metric for analysis.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece"
+      "url": "https://www.thehindu.com/children/why-does-being-in-nature-feel-so-good/article71794873.ece"
     }
   ],
   "history": [
     {
-      "year": 2001,
-      "point": "Burhanuddin Rabbani, political leader of the Northern Alliance, hands over power in Islamic State of Afghanistan to the interim government headed by President Hamid Karzai.",
+      "year": 1972,
+      "point": "The 16 survivors of the Andes flight disaster are rescued after 73 days, surviving by cannibalism.",
       "gs": "GS1"
     },
     {
-      "year": 2001,
-      "point": "Richard Reid attempts to destroy a passenger airliner by igniting explosives hidden in his shoes aboard American Airlines Flight 63.",
+      "year": 1947,
+      "point": "The transistor is first demonstrated at Bell Laboratories.",
       "gs": "GS1"
     },
     {
-      "year": 1997,
-      "point": "Somali Civil War: Hussein Farrah Aidid relinquishes the disputed title of President of Somalia by signing the Cairo Declaration, in Cairo, Egypt. It is the first major step towards reconciliation in Somalia since 1991.",
+      "year": 1941,
+      "point": "World War II: After 15 days of fighting, the Imperial Japanese Army occupies Wake Island.",
       "gs": "GS1"
     },
     {
-      "year": 1990,
-      "point": "Lech Wałęsa is elected President of Poland.",
+      "year": 1936,
+      "point": "Spanish Civil War: The Spanish Republic legalizes the Regional Defence Council of Aragon.",
       "gs": "GS1"
     },
     {
-      "year": 1989,
-      "point": "German reunification: Berlin's Brandenburg Gate re-opens after nearly 30 years, effectively ending the division of East and West Germany.",
+      "year": 1916,
+      "point": "World War I: Battle of Magdhaba: Allied forces defeat Turkish forces in the Sinai Peninsula.",
       "gs": "GS1"
     },
     {
-      "year": 1987,
-      "point": "In Zimbabwe, the political parties ZANU and ZAPU reach an agreement that ends the violence in the Matabeleland region known as the Gukurahundi.",
+      "year": 1913,
+      "point": "The Federal Reserve Act is signed into law by President Woodrow Wilson, creating the Federal Reserve System.",
       "gs": "GS1"
     },
     {
-      "year": 1978,
-      "point": "The pivotal Third Plenum of the 11th National Congress of the Chinese Communist Party is held in Beijing, with Deng Xiaoping reversing Mao-era policies to pursue a program for the reform and opening up.",
+      "year": 1905,
+      "point": "The Tampere conference, where Vladimir Lenin and Joseph Stalin meet for the first time, is held in Tampere, Finland.",
       "gs": "GS1"
     },
     {
-      "year": 1974,
-      "point": "Grande Comore, Anjouan and Mohéli vote to become the independent nation of Comoros. Mayotte remains under French administration.",
+      "year": 1879,
+      "point": "Second Anglo-Afghan War: British forces under Frederick Roberts, 1st Earl Roberts, repell an attack by Afghan tribesmen in the battle of Sherpur.",
       "gs": "GS1"
     },
     {
-      "year": 1963,
-      "point": "The cruise ship Lakonia burns 290 kilometres (180 mi) north of Madeira, Portugal with the loss of 128 lives.",
+      "year": 1793,
+      "point": "The Battle of Savenay: A decisive defeat of the royalist counter-revolutionaries in War in the Vendée during the French Revolution.",
       "gs": "GS1"
     },
     {
-      "year": 1937,
-      "point": "The Lincoln Tunnel opens to traffic in New York City.",
+      "year": 1688,
+      "point": "As part of the Glorious Revolution, King James II of England flees from England to Paris after being deposed in favor of his son-in-law and nephew, William of Orange and his daughter Mary.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "Nominated members in Jammu & Kashmir’s Assembly could undermine the results of the state elections.",
+    "The Indian government has approved ₹37,500 crore under a coal gasification scheme with the approval of four projects.",
+    "A dedicated platform has been launched providing access to all 99 Union Budgets since 1947.",
     "Law and order breakdown reported in Punjab raises concerns about internal security challenges.",
     "United Kingdom Maritime Trade Operations (UKMTO) reported an unknown projectile strike against a bulk carrier in the Strait of Hormuz.",
-    "India and Canada have finalized the terms of their Comprehensive Economic Partnership Agreement (CEPA).",
-    "A blast at the Chinakuri pit in Jharkhand resulted in 42 deaths, exposing ongoing safety deficiencies within India’s coal mines.",
-    "The Bank Union Federation (UBFU) opposes the government’s proposed increase in FDI limits within Public Sector Banks.",
-    "Air India has filed a police complaint regarding a ₹2.5-crore aircraft parts theft from Delhi airport stores."
+    "India and Canada have finalized the terms of their Comprehensive Economic Partnership Agreement (CEPA)."
   ]
 }
