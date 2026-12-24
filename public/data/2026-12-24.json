@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-24",
+  "currentAffairs": [
+    {
+      "point": "November data from the core sectors revealed trends in industrial production, impacting assessments of GDP growth and inflation forecasts.",
+      "whyInNews": "Supply-side bottlenecks are increasingly identified as a primary driver behind India’s current economic challenges.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/address-supplies-on-november-data-from-the-core-sectors/article71849121.ece"
+    },
+    {
+      "point": "Finance Minister Sitharaman announced amendments to the GST laws reducing compliance costs and simplifying procedures.",
+      "whyInNews": "The changes include modifications to arrest powers for tax officers, a raised prosecution threshold, and exemptions for smaller transactions.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
+    },
+    {
+      "point": "India has notified separate monthly quota norms for the domestic sale of imported sugar to address industry concerns regarding clarity on import regulations.",
+      "whyInNews": "This directly impacts India’s agricultural sector and its trade policy related to sugar exports.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/india-notifies-separate-monthly-quota-norms-for-domestic-sale-of-imported-sugar/article71849608.ece"
+    },
+    {
+      "point": "A significant cyber-attack targeting a major bank highlights vulnerabilities in India’s financial infrastructure.",
+      "whyInNews": "The incident necessitates an immediate assessment of cybersecurity protocols within the banking sector and potential regulatory responses.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece"
+    },
+    {
+      "point": "The Gauhati High Court has directed the Assam government to address issues related to wildlife justice and pangolin conservation.",
+      "whyInNews": "This reflects ongoing efforts to strengthen legal frameworks for combating wildlife crime within India’s biodiversity hotspots.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece"
+    },
+    {
+      "point": "The High Court has ruled that qualifications to practice evidence-based medicine must not be diluted.",
+      "whyInNews": "This decision addresses a critical issue of maintaining quality standards within the medical profession and its implications for patient care.",
+      "gs": "GS2",
+      "topic": "Governance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece"
+    },
+    {
+      "point": "The Indian government is implementing the PM Surya Ghar scheme to provide rooftop solar power installations for approximately 75 lakh households.",
+      "whyInNews": "This initiative involves a substantial financial outlay and rapid deployment of renewable energy infrastructure.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
+    },
+    {
+      "point": "JSW Group has announced an integrated electric vehicle plant and associated infrastructure project in Singur, West Bengal.",
+      "whyInNews": "This reflects ongoing efforts to promote manufacturing and investment within India’s automotive sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/west-bengal-govt-confident-of-completing-singur-land-purchase-by-january/article71849667.ece"
+    },
+    {
+      "point": "A captive-bred Bengal tiger, GFD-22, was captured in Vandalur Safari Park after escaping from its enclosure in Gudalur, Tamil Nadu.",
+      "whyInNews": "This incident exposes vulnerabilities within the existing translocation and habitat management strategies for tigers.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-gudalur-tiger-gfd-22-ended-up-in-a-cage-in-vandalur/article71842739.ece"
+    },
+    {
+      "point": "The CBFC muted the name ‘Ambethkar’ in the film *Makkal Kavalan* without legal basis.",
+      "whyInNews": "This highlights a potential conflict between state censorship and artistic freedom, relevant to constitutional law and governance.",
+      "gs": "GS2",
+      "topic": "Polity",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece"
+    },
+    {
+      "point": "Sheikh Hasina's first homecoming after exile in 1981 marked a pivotal moment following President Rahman’s assassination and Ershad’s rise to power.",
+      "whyInNews": "It highlights the instability of the early post-war period in Bangladesh and its implications for regional geopolitics.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece"
+    },
+    {
+      "point": "MoS Coal announced an increase in coal stock levels at thermal power plants to 25.1 MT.",
+      "whyInNews": "This reflects a strategic shift in energy policy and inventory management within the Indian power sector.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece"
+    },
+    {
+      "point": "Dense fog at Delhi airport caused over 150 flight delays and cancellations impacting air traffic operations.",
+      "whyInNews": "The disruption highlights a critical operational challenge for India’s aviation sector during the peak travel season.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/dense-fog-disrupts-flight-operations-at-delhi-airport-over-150-flights-delayed/article71849497.ece"
+    },
+    {
+      "point": "Scientists have identified a new species of Indo-Burmese pangolin with a distinct evolutionary history dating back 3.4 million years.",
+      "whyInNews": "Genetic analysis confirms the divergence between this pangolin population and other Chinese pangolins, highlighting ongoing biodiversity research.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece"
+    },
+    {
+      "point": "Banks are being urged to conduct periodic cybersecurity risk assessments to mitigate potential attacks.",
+      "whyInNews": "Following recent cyberattacks on Indian banks, this news emphasizes the urgent need for proactive vulnerability management.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece"
+    }
+  ],
+  "history": [
+    {
+      "year": 1979,
+      "point": "The first Ariane 1 rocket is launched from ELA-1 at the Guiana Space Centre.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1969,
+      "point": "Nigerian troops capture Umuahia, the Biafran capital.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1968,
+      "point": "Apollo program: The crew of Apollo 8 enters into orbit around the Moon, becoming the first humans to do so. They performed ten lunar orbits, took the Earthrise photograph, broadcast live TV pictures, and read the first...",
+      "gs": "GS1"
+    },
+    {
+      "year": 1955,
+      "point": "A flood devastates California, killing 74 people across portions of the state.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1951,
+      "point": "Libya becomes independent. Idris I is proclaimed King of Libya.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1944,
+      "point": "World War II: The Belgian Troopship Leopoldville was torpedoed and sank with the loss of 763 soldiers and 56 crew.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1943,
+      "point": "World War II: U.S. General Dwight D. Eisenhower is named Supreme Allied Commander for Operation Overlord.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1924,
+      "point": "Albania becomes a republic.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1920,
+      "point": "Gabriele D'Annunzio surrendered the Italian Regency of Carnaro in the city of Fiume to Italian Armed Forces.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1914,
+      "point": "World War I: The \"Christmas truce\" begins.",
+      "gs": "GS1"
+    }
+  ],
+  "revision": [
+    "Banks are being urged to conduct periodic cybersecurity risk assessments to mitigate potential attacks.",
+    "India's crude oil imports fell by 6.2% but the overall import bill surged by 54%, reflecting increased global energy prices.",
+    "The thermal power capacity under PM Surya Ghar has increased by 80% in Uttar Pradesh due to enhanced solar installations.",
+    "Nominated members in Jammu & Kashmir’s Assembly could undermine the results of the state elections.",
+    "The Indian government has approved ₹37,500 crore under a coal gasification scheme with the approval of four projects.",
+    "A dedicated platform has been launched providing access to all 99 Union Budgets since 1947."
+  ]
+}
