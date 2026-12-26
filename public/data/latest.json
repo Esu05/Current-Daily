@@ -1,185 +1,185 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "currentAffairs": [
     {
-      "point": "Several individuals died due to oxygen deficiency during medical treatment in Odisha hospitals, raising concerns about preparedness and safety protocols within healthcare facilities.",
-      "whyInNews": "This incident serves as a stark reminder of the potential for preventable deaths when basic safeguards are lacking.",
-      "gs": "GS3",
-      "topic": "Disaster",
+      "point": "The missed opportunity for democracy in Bangladesh raises concerns about instability within the region and potential implications for India’s strategic interests.",
+      "whyInNews": "Bangladesh’s political trajectory directly impacts regional security dynamics and India-Bangladesh relations.",
+      "gs": "GS2",
+      "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece"
+      "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece"
     },
     {
-      "point": "An explosion near a security checkpoint in Damascus resulted in three fatalities.",
-      "whyInNews": "This event highlights ongoing instability within Syria and its impact on international diplomatic efforts.",
-      "gs": "GS3",
-      "topic": "Security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece"
-    },
-    {
-      "point": "CPI inflation remains above the upper tolerance level of 6% across multiple states indicating broader price pressures.",
-      "whyInNews": "The RBI’s assessment provides a key indicator for evaluating inflationary risks and informing policy responses.",
+      "point": "Oil Marketing Companies (OMCs) are projecting a ₹1.4 lakh crore funding gap in FY27 due to volatile crude prices and macroeconomic factors.",
+      "whyInNews": "This highlights potential risks to government revenue and the need for strategic energy policy adjustments.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece"
+      "url": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece"
     },
     {
-      "point": "Tata Power has deployed the first battery-integrated EV charging station on NH48.",
-      "whyInNews": "The facility addresses range anxiety and improves reliability for highway charging infrastructure.",
+      "point": "Gujarat launched a comprehensive Natural Gas Distribution Policy aimed at promoting LPG-free housing societies across the state.",
+      "whyInNews": "The policy’s multi-sectoral approach – households, transport, trade & industry, and infrastructure – highlights Gujarat's proactive strategy for diversifying its energy sources.",
       "gs": "GS2",
-      "topic": "IR",
+      "topic": "Governance",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/tata-power-deploys-first-battery-integrated-ev-charging-station-on-nh48/article71855431.ece"
+      "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece"
     },
     {
-      "point": "India’s third edition of the Indian Sign Language (ISL) Dictionary has been released with 10,000 words including medical and technical terms.",
-      "whyInNews": "This expansion addresses a critical gap in communication resources for the deaf population.",
+      "point": "India has launched the third edition of the Indian Sign Language (ISL) Dictionary, expanding its vocabulary to 10,000 words including medical and technical terms.",
+      "whyInNews": "This reflects ongoing efforts to improve communication access for the Deaf community in India.",
       "gs": "GS2",
       "topic": "Social Justice",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
     },
     {
-      "point": "Authorities are considering establishing animal rehabilitation centers near natural forest habitats to mitigate the impact of escaped tigers.",
-      "whyInNews": "This reflects ongoing concerns about human-wildlife conflict and the importance of habitat preservation.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece"
-    },
-    {
-      "point": "Goa’s Scheduled Tribe population has been officially pegged at 1.33 lakh based on the 2001 Census figures.",
-      "whyInNews": "This data point is crucial for analyzing social inclusion and targeted welfare programs within Goa.",
+      "point": "Allegations of 'encounter' killings in West Bengal have triggered widespread human rights concerns regarding police conduct and due process.",
+      "whyInNews": "The ongoing series of incidents highlights a critical issue of accountability within the Indian legal system and raises questions about state-police relations.",
       "gs": "GS2",
       "topic": "Social Justice",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece"
+      "url": "https://www.thehindu.com/opinion/editorial/justice-denied-on-encounter-killings-in-west-bengal/article71856677.ece"
     },
     {
-      "point": "Hezbollah has stated its unwillingness to disarm if the Israeli occupation persists.",
-      "whyInNews": "This reflects a key obstacle to de-escalation and stability in Lebanon, with potential ramifications for regional alliances.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece"
-    },
-    {
-      "point": "The Finance Minister announced amendments to the Goods and Services Tax (GST) legislation reducing compliance costs and simplifying procedures.",
-      "whyInNews": "These changes directly affect business operations and government revenue collection within India’s tax framework.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
-    },
-    {
-      "point": "The Central Bureau of Investigation (CBI) has booked the Maharashtra State Sugar Co-operative Limited in an alleged ₹17.15 crore loan diversion case.",
-      "whyInNews": "This highlights concerns about financial irregularities and governance within key public sector entities, a recurring theme in Indian policy.",
-      "gs": "GS2",
-      "topic": "Governance",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/cbi-books-maharashtra-sugar-cooperative-in-alleged-1715-crore-loan-diversion/article71855429.ece"
-    },
-    {
-      "point": "Delhi's air quality has been consistently poor this year, recorded at only 63 days of good or satisfactory levels.",
-      "whyInNews": "The MP’s statement highlights a significant and ongoing environmental crisis impacting the capital city.",
-      "gs": "GS2",
-      "topic": "IR",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece"
-    },
-    {
-      "point": "A magnitude 4.8 earthquake struck Kangra district of Himachal Pradesh.",
-      "whyInNews": "The tremor was felt across several states, necessitating monitoring for potential damage and rescue operations.",
+      "point": "At least 19 people died in a stampede at a Christmas charity event in Nigeria.",
+      "whyInNews": "The incident raises concerns about security and stability within the host nation, potentially impacting India’s diplomatic engagement.",
       "gs": "GS3",
       "topic": "Disaster",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/himachal-pradesh/himachal-kangra-earthquake-no-casualties-reported/article71855478.ece"
+      "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
     },
     {
-      "point": "The High Court’s amendment act protects the requirement for evidence-based medicine qualifications in homeopathy practice.",
-      "whyInNews": "This addresses a potential weakening of professional standards within a regulated medical field.",
+      "point": "SEBI has rolled back the Additional Disclosure Framework (ADF) for foreign portfolio investors.",
+      "whyInNews": "This rollback raises concerns about potential market instability and regulatory oversight following the Adani-Hindenburg controversy.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
+    },
+    {
+      "point": "The AAI has directed crisis-hit SpiceJet to vacate office space at various airports.",
+      "whyInNews": "This reflects on the financial health of a key player in India’s aviation sector and potential disruptions.",
+      "gs": "GS3",
+      "topic": "Economy",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/aai-asks-crisis-hit-spicejet-to-vacate-office-space-at-various-airports/article71857070.ece"
+    },
+    {
+      "point": "Lack of DNA data hinders the mapping of earthworm species on farmland.",
+      "whyInNews": "This information directly relates to improving soil management techniques for food security.",
+      "gs": "GS3",
+      "topic": "Agriculture",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece"
+    },
+    {
+      "point": "The phenomenon of El Niño is triggered by warming in the Pacific Ocean, leading to disruptions across various climates globally.",
+      "whyInNews": "Understanding the mechanisms behind El Niño provides crucial context for analyzing and predicting extreme weather events.",
       "gs": "GS2",
-      "topic": "Polity",
+      "topic": "IR",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece"
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece"
     },
     {
-      "point": "U.S. Secretary of Labour Keith Sonderling announced a department-wide effort to prevent further job outsourcing by American companies via Global Business Centers (GCCs).",
-      "whyInNews": "This reflects ongoing concerns about the impact of globalization and offshoring on domestic employment, a key theme in Indian economic policy debates.",
+      "point": "DRDO has successfully completed deep-dive trials of its indigenous HEAUV demonstrating autonomous navigation systems.",
+      "whyInNews": "This trial highlights India’s growing self-reliance in developing advanced underwater technologies crucial for maritime security.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+    },
+    {
+      "point": "Several individuals died due to oxygen deficiency during medical procedures in Odisha hospitals, raising concerns about safety protocols and emergency response systems.",
+      "whyInNews": "This event underscores the importance of monitoring healthcare facilities for potential hazards and ensuring adequate preparedness.",
+      "gs": "GS3",
+      "topic": "Disaster",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece"
+    },
+    {
+      "point": "Federal police arrested individuals planning attacks on Brasília’s government buildings, the metro system, and courts using Telegram.",
+      "whyInNews": "The attack plot highlights vulnerabilities in security infrastructure and potential for politically motivated violence.",
+      "gs": "GS3",
+      "topic": "Security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
+    },
+    {
+      "point": "New amphibian species were discovered in the Western Ghats, India.",
+      "whyInNews": "The discovery highlights ongoing efforts to document Indian biodiversity and assess potential conservation needs.",
+      "gs": "GS2",
+      "topic": "IR",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-species-discovered-in-india-in-2026-green-humour-by-rohan-chakravarty/article71844323.ece"
+    },
+    {
+      "point": "CPI inflation remains above the upper tolerance level for the second consecutive month, signaling continued inflationary pressures.",
+      "whyInNews": "The RBI’s assessment directly relates to current economic conditions and potential policy responses.",
       "gs": "GS3",
       "topic": "Economy",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece"
-    },
-    {
-      "point": "India's Current Account Deficit (CAD) has widened to US$19.2 billion in Q2:2026-27.",
-      "whyInNews": "This reflects a shift in capital flows and requires monitoring for potential economic risks.",
-      "gs": "GS3",
-      "topic": "Economy",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece"
+      "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece"
     }
   ],
   "history": [
     {
       "year": 1991,
-      "point": "Mikhail Gorbachev resigns as President of the Soviet Union (the union itself is dissolved the next day). Ukraine's referendum is finalized and Ukraine officially leaves the Soviet Union.",
+      "point": "The Supreme Soviet of the Soviet Union meets and formally dissolves the Soviet Union, ending the Cold War.",
       "gs": "GS1"
     },
     {
-      "year": 1989,
-      "point": "Romanian Revolution: Deposed President of Romania Nicolae Ceaușescu and his wife, Elena, are condemned to death and executed after a summary trial.",
+      "year": 1975,
+      "point": "Tu-144, the world's first commercial supersonic aircraft, surpassing Mach 2, goes into service.",
       "gs": "GS1"
     },
     {
-      "year": 1977,
-      "point": "Israeli Prime Minister Menachem Begin meets in Egypt with its president Anwar Sadat.",
-      "gs": "GS1"
-    },
-    {
-      "year": 1946,
-      "point": "The first European self-sustaining nuclear chain reaction is initiated within the Soviet Union's F-1 nuclear reactor.",
+      "year": 1948,
+      "point": "The last Soviet troops withdraw from North Korea.",
       "gs": "GS1"
     },
     {
       "year": 1941,
-      "point": "World War II: Battle of Hong Kong ends, beginning the Japanese occupation of Hong Kong.",
+      "point": "British Prime Minister Winston Churchill addresses a joint meeting of the U.S. Congress.",
       "gs": "GS1"
     },
     {
-      "year": 1941,
-      "point": "Admiral Émile Muselier seizes the archipelago of Saint Pierre and Miquelon, which become the first part of France to be liberated by the Free French Forces.",
+      "year": 1926,
+      "point": "World premiere of Sibelius's tone poem Tapiola.",
       "gs": "GS1"
     },
     {
-      "year": 1870,
-      "point": "Wagner's Siegfried Idyll is first performed.",
+      "year": 1898,
+      "point": "Marie and Pierre Curie announce the isolation of radium.",
       "gs": "GS1"
     },
     {
-      "year": 1868,
-      "point": "Pardons for ex-Confederates: United States President Andrew Johnson grants an unconditional pardon to all Confederate veterans.",
+      "year": 1861,
+      "point": "American Civil War: The Trent Affair: Confederate diplomatic envoys James Murray Mason and John Slidell are freed by the United States government, thus easing tensions between the U.S. and the United Kingdom.",
       "gs": "GS1"
     },
     {
-      "year": 1724,
-      "point": "J. S. Bach leads the first performance of Gelobet seist du, Jesu Christ, BWV 91, in Leipzig, based on Luther's 1524 Christmas hymn.",
+      "year": 1843,
+      "point": "The discovery of octonions by John T. Graves, who denoted them with a boldface O, was announced to his mathematician friend William Hamilton, discoverer of quaternions, in a letter on this date.",
       "gs": "GS1"
     },
     {
-      "year": 1356,
-      "point": "Charles IV, Holy Roman Emperor, promulgates the Golden Bull, a constitution for his empire.",
+      "year": 1476,
+      "point": "Galeazzo Maria Sforza, duke of Milan, is assassinated by rebellious Milanese nobles. He is succeeded by his son Gian Galeazzo Sforza.",
+      "gs": "GS1"
+    },
+    {
+      "year": 1898,
+      "point": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
       "gs": "GS1"
     }
   ],
   "revision": [
+    "Several individuals died due to oxygen deficiency during medical treatment in Odisha hospitals, raising concerns about preparedness and safety protocols within healthcare facilities.",
+    "An explosion near a security checkpoint in Damascus resulted in three fatalities.",
+    "CPI inflation remains above the upper tolerance level of 6% across multiple states indicating broader price pressures.",
     "November data from the core sectors revealed trends in industrial production, impacting assessments of GDP growth and inflation forecasts.",
     "Finance Minister Sitharaman announced amendments to the GST laws reducing compliance costs and simplifying procedures.",
-    "India has notified separate monthly quota norms for the domestic sale of imported sugar to address industry concerns regarding clarity on import regulations.",
-    "Banks are being urged to conduct periodic cybersecurity risk assessments to mitigate potential attacks.",
-    "India's crude oil imports fell by 6.2% but the overall import bill surged by 54%, reflecting increased global energy prices.",
-    "The thermal power capacity under PM Surya Ghar has increased by 80% in Uttar Pradesh due to enhanced solar installations."
+    "India has notified separate monthly quota norms for the domestic sale of imported sugar to address industry concerns regarding clarity on import regulations."
   ]
 }
